@@ -3,7 +3,7 @@
 A computer is a device that has multiple _hardware_ components. Each component performs a distinct task. The computer's brain is its Central Processing Unit (CPU) and memory. The CPU performs basic arithmetic and logical operation using the Arithmetic and Logic Unit (ALU). The memory is of two kinds. One is the short-term memory that is cleared out when your program is terminated. Usually, one way to implement short-term memory is using Random Access Memory (RAM). Another type is secondary storage. Modern computers use solid-state drives (SSD), which are very fast but a lot slower than RAM. Larger data is stored on the secondary storage. When needed, parts of the data can be loaded into the RAM. Programming languages often have ways to use both the RAM and secondary storage. 
 
 
-![](https://github.com/csdeptku/CS126-Python/blob/main/images/cpu.jpg)
+![](https://github.com/csdeptku/CS126-Python/blob/main/images/cpu.jpg ==300x240)
 
 ![](https://github.com/csdeptku/CS126-Python/blob/main/images/dram.jpg)
 
