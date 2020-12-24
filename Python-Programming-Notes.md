@@ -1,0 +1,8 @@
+
+## The Role of Languages and Translators 
+
+We use programming languages to communicate with computers. We construct sentences that translate to commands for a computer's CPU to execute. These sentences are not immediately understandable by the computer. To bridge this gap, we use a program called the **compiler** or the **translator** to translate our program (that is written in Python) to **machine code**. As programmers, we write programs, which will be translated by the compiler to machine code. When we would like to execute the program, the **operating system** assists us in loading our program into short-term memory (RAM). When the program is in RAM, the CPU starts executing the instructions in our program until the last instruction is executed. 
+
+## Sequential Execution 
+
+Programs consist of lines of code. Each line is an **instruction** for the CPU to execute to achieve a specific goal. For example, an instruction can simply be to compute `x/y`. As a programmer, we specify that we would like to know the result of dividing `x` by `y`. The CPU starts executing these instructions starting with the first line of code in our program. Once the first line of code is executed (without any problems), the CPU goes to the next line of code. This **sequential** execution continues until the last line of code is executed. As we may imagine, the CPU will not correct our mistakes or do things that we did not specify in a computer program. Instead, the CPU will do we ask, even though what we ask may not be correct. Therefore, it is the job of the program to make sure that the program performs what it should do. 
