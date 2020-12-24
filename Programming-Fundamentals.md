@@ -35,9 +35,9 @@ These operators have precedence in the way they are evaluated in Python. In addi
 
 ## Python Strings
 
-To receive input from the user, programmers can use the ``input()`` function, for example, ``s = input()``, which will cause the program to wait for something to be provided by the user using the keyboard. As soon as the user hits on enter, the program collects all the characters that the user entered on the keyboard and stores them as a **string** in the variable s (or whatever variable you want to have). 
+To receive input from the user, programmers can use the ``input()`` function, for example, ``s = input()``, which will cause the program to wait for something to be provided by the user using the keyboard. As soon as the user hits on enter, the program collects all the characters that the user entered on the keyboard and stores them as a **string** in the variable ``s`` (or whatever variable you want to have). 
 
-We learned how to convert a string into an integer: ``int(s)`` will result in an integer value only if s is a string with all numbers in it, such as: "100" -> 100. 
+We learned how to convert a string into an integer: ``int(s)`` will result in an integer value only if ``s`` is a string with all numbers in it, such as: "100" -> 100. 
 
 The print function is useful when we want to see the value of an expression on the computer's screen, if not using the Python shell. For example, ``print(math.pi)`` will display the value of the number ``pi`` on the screen. 
 
