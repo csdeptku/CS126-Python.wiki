@@ -11,7 +11,7 @@ A computer is a device that has multiple _hardware_ components. Each component p
 
 We use programming languages to communicate with computers. We construct sentences that translate to commands for a computer's CPU to execute. These sentences are not immediately understandable by the computer. To bridge this gap, we use a program called the **compiler** or the **translator** to translate our program (that is written in Python) to **machine code**. As programmers, we write programs, which will be translated by the compiler to machine code. When we would like to execute the program, the **operating system** assists us in loading our program into short-term memory (RAM). When the program is in RAM, the CPU starts executing the instructions in our program until the last instruction is executed. 
 
-![](![](https://github.com/csdeptku/CS126-Python/blob/main/images/dram.jpg))
+![](https://github.com/csdeptku/CS126-Python/blob/main/images/python-logo.png)
 
 ## Sequential Execution 
 
