@@ -1,1 +1,2 @@
-Welcome to the CS126-Python wiki!
+Check out the Python notes for CS126: 
+* [Fundamentals](https://github.com/csdeptku/CS126-Python/wiki/Python-Programming-Notes) 
