@@ -1,2 +1,2 @@
 Check out the Python notes for CS126: 
-* [Fundamentals](https://github.com/csdeptku/CS126-Python/wiki/Python-Programming-Notes) 
+* [Fundamentals](https://github.com/csdeptku/CS126-Python/wiki/Programming-Fundamentals) 
