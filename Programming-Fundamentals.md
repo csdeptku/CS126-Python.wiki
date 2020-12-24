@@ -24,3 +24,22 @@ A major benefit of computer programs is to transform **data** into **information
 ## Syntax and grammar
 
 Similar to natural (human) languages, computer programming languages have specific grammar. Those who develop these languages specify how a program's statement must be written correctly. The major duty of the compiler is to check the program against the language grammar to conclude if the program has correct **syntax** (written correctly). If our program is not written correctly, the compiler will produce a **syntax error** and will not translate our program into machine code. Therefore, we will not be able to execute our program. 
+
+## Python Expressions
+
+A program must be written in the correct syntax to be translated by the compiler. The correct syntax follows the rules of the programming language. For example, how a programmer can define a name in a program? Naming rules are defined based on the programming language.
+In addition to rules, there are tools that the Python language gives us to write programs. These tools are keywords, names, constants, and comments. We also learned that names can contain any letter, digit, or _ but cannot start with a digit. Python has a nice shell program, which we can use as a calculator. Starting to write simple programs, we learned that a Python program consists of statements. We learned that there are assignment statements and expressions. Each assignment looks like this: name = expression. For example, ``x = 52`` is correct assignment statement. Each expression must evaluate to a single value, which has a type. 
+
+An expression can have arithmetic operators, which are: ``**, *, /, //, %, +, -``. 
+These operators have precedence in the way they are evaluated in Python. In addition to regular assignments, Python allows for augmented assignments. For example, we can say: ``x+=5`` instead of ``x = x+5``. Do not forget that an assignment does _not_ mean equality. Remember that the value of any variable can change, but constants remain as they are forever.
+
+## Python Strings
+
+To receive input from the user, programmers can use the ``input()`` function, for example, ``s = input()``, which will cause the program to wait for something to be provided by the user using the keyboard. As soon as the user hits on enter, the program collects all the characters that the user entered on the keyboard and stores them as a **string** in the variable s (or whatever variable you want to have). 
+
+We learned how to convert a string into an integer: ``int(s)`` will result in an integer value only if s is a string with all numbers in it, such as: "100" -> 100. 
+
+The print function is useful when we want to see the value of an expression on the computer's screen, if not using the Python shell. For example, ``print(math.pi)`` will display the value of the number ``pi`` on the screen. 
+
+Do not forget that strings can also be values and could be stored in any variable. One can work with parts of a string by using indexing: the string ``"KUWAIT"`` has the following indexes: 0, 1, 2, 3, 4, 5 and -1, -2, -3, -4, -5, -6. For example, ``"Kuwait"[-1]`` evaluates to the string ``"t"``. One can get more than one character of a string by defining a range: ``"Kuwait"[:2]`` which evaluates to ``"Ku"``.
+
