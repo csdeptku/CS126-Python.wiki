@@ -4,7 +4,8 @@ A computer is a device that has multiple _hardware_ components. Each component p
 
 
 <img src='https://github.com/csdeptku/CS126-Python/blob/main/images/cpu.jpg' width="300" height="240" >
-![](https://github.com/csdeptku/CS126-Python/blob/main/images/dram.jpg)
+
+<img src='https://github.com/csdeptku/CS126-Python/blob/main/images/dram.jpg' width="300" height="166" >
 
 ## The Role of Languages and Translators 
 
