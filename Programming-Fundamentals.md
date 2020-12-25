@@ -50,7 +50,7 @@ Do not forget that strings can also be values and could be stored in any variabl
 
 <center>
 <table>
-  <tr>
+  <tr class=".bg-yellow-light">
     <td>-6</td>
     <td>-5</td>
     <td>-4</td>
