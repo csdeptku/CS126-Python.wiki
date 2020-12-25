@@ -46,5 +46,15 @@ We learned how to convert a string into an integer: ``int(s)`` will result in an
 
 The print function is useful when we want to see the value of an expression on the computer's screen, if not using the Python shell. For example, ``print(math.pi)`` will display the value of the number ``pi`` on the screen. 
 
-Do not forget that strings can also be values and could be stored in any variable. One can work with parts of a string by using indexing: the string ``"KUWAIT"`` has the following indexes: 0, 1, 2, 3, 4, 5 and -1, -2, -3, -4, -5, -6. For example, ``"Kuwait"[-1]`` evaluates to the string ``"t"``. One can get more than one character of a string by defining a range: ``"Kuwait"[:2]`` which evaluates to ``"Ku"``.
+Do not forget that strings can also be values and could be stored in any variable. One can work with parts of a string by using indexing: the string ``"Kuwait"`` has the following indexes: 0, 1, 2, 3, 4, 5 and -1, -2, -3, -4, -5, -6. For example, ``"Kuwait"[-1]`` evaluates to the string ``"t"``. One can get more than one character of a string by defining a range: ``"Kuwait"[:2]`` which evaluates to ``"Ku"``.
 
+<table>
+  <tr>
+    <td>K</td>
+    <td>u</td>
+    <td>w</td>
+    <td>a</td>
+    <td>i</td>
+    <td>t</td>
+  </tr>
+</table>
