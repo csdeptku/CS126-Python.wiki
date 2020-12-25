@@ -50,14 +50,14 @@ Do not forget that strings can also be values and could be stored in any variabl
 
 <center>
 <table>
-  <th>
+  <tr>
     <td>-6</td>
     <td>-5</td>
     <td>-4</td>
     <td>-3</td>
     <td>-2</td>
     <td>-1</td>
-  </th>
+  </tr>
   <tr>
     <td>K</td>
     <td>u</td>
@@ -66,13 +66,13 @@ Do not forget that strings can also be values and could be stored in any variabl
     <td>i</td>
     <td>t</td>
   </tr>
-  <th>
+  <tr>
     <td>0</td>
     <td>1</td>
     <td>2</td>
     <td>3</td>
     <td>4</td>
     <td>5</td>
-  </th>
+  </tr>
 </table>
 <center>
