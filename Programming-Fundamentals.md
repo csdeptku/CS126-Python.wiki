@@ -29,6 +29,17 @@ Similar to natural (human) languages, computer programming languages have specif
 
 A sentence in the Python programming language is called a statement. There are various kinds of statements. The most basic ones that we study first are expressions, which result in values, and assignment statements. An assignment has a left-hand side (LHS) and a right-hand side (RHS) and the ``=`` in the middle. For example, ``x = 10`` is an assignment statement. This statement asks the CPU to reserve some memory in RAM, give the name ``x`` to that memory location, and put the value ``10`` in ``x``. This does not exactly mean the equality sign we know from **algebraic expressions**. 
 
+As an exercise, without using Python, find out what is the value of ``y`` and what is the value of ``x`` when the CPU finishes the execution of the program below: 
+```python
+x = 1
+x = x+1
+x = x-2
+x = x*2
+x/= 2
+y = 5
+y = y+x
+```
+
 ## Python Expressions
 
 A program must be written in the correct syntax to be translated by the compiler. The correct syntax follows the rules of the programming language. For example, how a programmer can define a name in a program? Naming rules are defined based on the programming language.
