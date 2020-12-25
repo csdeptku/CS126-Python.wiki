@@ -48,9 +48,8 @@ The print function is useful when we want to see the value of an expression on t
 
 Do not forget that strings can also be values and could be stored in any variable. One can work with parts of a string by using indexing: the string ``"Kuwait"`` has the following indexes: 0, 1, 2, 3, 4, 5 and -1, -2, -3, -4, -5, -6. For example, ``"Kuwait"[-1]`` evaluates to the string ``"t"``. One can get more than one character of a string by defining a range: ``"Kuwait"[:2]`` which evaluates to ``"Ku"``.
 
-<center>
 <table>
-  <tr class=".bg-yellow-light">
+<tr>
     <td>-6</td>
     <td>-5</td>
     <td>-4</td>
@@ -75,4 +74,3 @@ Do not forget that strings can also be values and could be stored in any variabl
     <td>5</td>
   </tr>
 </table>
-<center>
