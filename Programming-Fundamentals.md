@@ -25,13 +25,18 @@ A major benefit of computer programs is to transform **data** into **information
 
 Similar to natural (human) languages, computer programming languages have specific grammar. Those who develop these languages specify how a program's statement must be written correctly. The major duty of the compiler is to check the program against the language grammar to conclude if the program has correct **syntax** (written correctly). If our program is not written correctly, the compiler will produce a **syntax error** and will not translate our program into machine code. Therefore, we will not be able to execute our program. 
 
+## Python Statements
+
+A sentence in the Python programming language is called a statement. There are various kinds of statements. The most basic ones that we study first are expressions, which result in values, and assignment statements. An assignment has a left-hand side (LHS) and a right-hand side (RHS) and the ``=`` in the middle. For example, ``x = 10`` is an assignment statement. This statement asks the CPU to reserve some memory in RAM, give the name ``x`` to that memory location, and put the value ``10`` in ``x``. This does not exactly mean the equality sign we know from **algebraic expressions**. 
+
 ## Python Expressions
 
 A program must be written in the correct syntax to be translated by the compiler. The correct syntax follows the rules of the programming language. For example, how a programmer can define a name in a program? Naming rules are defined based on the programming language.
 In addition to rules, there are tools that the Python language gives us to write programs. These tools are keywords, names, constants, and comments. We also learned that names can contain any letter, digit, or _ but cannot start with a digit. Python has a nice shell program, which we can use as a calculator. Starting to write simple programs, we learned that a Python program consists of statements. We learned that there are assignment statements and expressions. Each assignment looks like this: name = expression. For example, ``x = 52`` is correct assignment statement. Each expression must evaluate to a single value, which has a type. 
 
-An expression can have arithmetic operators, which are: ``**, *, /, //, %, +, -``. 
-These operators have precedence in the way they are evaluated in Python. In addition to regular assignments, Python allows for augmented assignments. For example, we can say: ``x+=5`` instead of ``x = x+5``. Do not forget that an assignment does _not_ mean equality. Remember that the value of any variable can change, but constants remain as they are forever.
+An expression can have arithmetic operators, which are: ``**, *, /, //, %, +, -`` (given in the order of precedence). Operator precedence means when we have several operations in one expression, those operations with higher precedence are evaluated first. Expressions can include parentheses ``()``, which have the highest possible precedence. Also, when two or more operators of the same level of precedence show up in one expression, we would give priority from left to right. Note that ``+`` and ``-`` each have two meanings. When ``+`` or ``-`` are used as unary operators, they mean positive and negative and have precedence just below ``**``. When they are used as binary operators, they are treated as addition and subtraction operators and have precedence just below ``*``. 
+
+In addition to regular assignments, Python allows for augmented assignments. For example, we can say: ``x+=5`` instead of ``x = x+5``. Do not forget that an assignment does _not_ mean equality. Remember that the value of any variable can change, but constants remain as they are forever.
 
 ## Python Strings
 
