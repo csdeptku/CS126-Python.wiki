@@ -1,0 +1,1 @@
+Notes on computer programming in Python for students that do not major in computer science. Author: [Hussain Almohri](https://almohri.io). December 2020.
