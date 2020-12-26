@@ -9,25 +9,34 @@ A computer is a device that has multiple _hardware_ components. Each component p
 
 ## The Role of Languages and Translators 
 
-We use programming languages to communicate with computers. We construct sentences that translate to commands for a computer's CPU to execute. These sentences are not immediately understandable by the computer. To bridge this gap, we use a program called the **compiler** or the **translator** to translate our program (that is written in Python) to **machine code**. As programmers, we write programs, which will be translated by the compiler to machine code. When we would like to execute the program, the **operating system** assists us in loading our program into short-term memory (RAM). When the program is in RAM, the CPU starts executing the instructions in our program until the last instruction is executed. 
+We use programming languages to communicate with computers. We construct sentences that translate to commands for a computer's CPU to execute. These sentences are not immediately understandable by the computer. To bridge this gap, we use a program called the **compiler** or the **translator** to translate our program (that is written in Python) to **machine code**. As programmers, we write programs, which will be translated by the compiler to machine code. When we would like to execute the program, the **operating system** helps us load our program into short-term memory (RAM). When the program is in RAM, the CPU starts executing our program's instructions until the last instruction is executed. 
 
 ![](https://github.com/csdeptku/CS126-Python/blob/main/images/python-logo.png)
 
 ## Sequential Execution 
 
-Programs consist of lines of code. Each line is an **instruction** for the CPU to execute to achieve a specific goal. For example, an instruction can simply be to compute `x/y`. As a programmer, we specify that we would like to know the result of dividing `x` by `y`. The CPU starts executing these instructions starting with the first line of code in our program. Once the first line of code is executed (without any problems), the CPU goes to the next line of code. This **sequential** execution continues until the last line of code is executed. As we may imagine, the CPU will not correct our mistakes or do things that we did not specify in a computer program. Instead, the CPU will do what we ask, even though what we ask may not be correct. Therefore, it is the job of the program to make sure that the program performs what it should do. 
+Programs consist of lines of code. Each line is an **instruction** for the CPU to execute to achieve a specific goal. For example, an instruction can be to compute `x/y`. As a programmer, we specify that we would like to know how to divide `x` by `y`. The CPU starts executing these instructions starting with the first line of code in our program. Once the first line of code is executed (without any problems), the CPU goes to the next line of code. This **sequential** execution continues until the last line of code is executed. As we may imagine, the CPU will not correct our mistakes or do things that we did not specify in a computer program. Instead, the CPU will do what we ask, even though what we ask may not be correct. Therefore, it is the program's job to make sure that the program performs what it should do. 
 
 ## Data to Information
 
-A major benefit of computer programs is to transform **data** into **information**. Data can be in many forms. For example, you could collect the grades of all students at the 10th grade's mathematics course across all public high schools. We may write a simple program to produce the average of all the grades and their standard deviations. Further, we may print the maximum, the median, and the minimum grade for all students. These (and more complicated applications) are the information that will be produced from the programs we write. Special to the Python language, we have many simple and efficient tools in the language that can aid us to collect and store data in memory, perform the computation that we need, and then print the final information that will be used in our daily work. 
+A major benefit of computer programs is to transform **data** into **information**. Data can be in many forms. For example, you could collect all students' grades at the 10th grade's mathematics course across all public high schools. We may write a simple program to produce the average of all the grades and their standard deviations. Further, we may print the maximum, the median, and the minimum grade for all students. These (and more complicated applications) are the information produced from the programs we write. Special to the Python language, we have many simple and efficient tools in the language that can help us collect and store data in memory, perform the computation that we need, and then print the final information used in our daily work. 
 
 ## Syntax and grammar
 
-Similar to natural (human) languages, computer programming languages have specific grammar. Those who develop these languages specify how a program's statement must be written correctly. The major duty of the compiler is to check the program against the language grammar to conclude if the program has correct **syntax** (written correctly). If our program is not written correctly, the compiler will produce a **syntax error** and will not translate our program into machine code. Therefore, we will not be able to execute our program. 
+Similar to natural (human) languages, computer programming languages have specific grammar. Those who develop these languages specify how a program's statement must be written correctly. The compiler's major duty is to check the program against the language grammar to conclude if the program has correct **syntax** (written correctly). If our program is not written correctly, the compiler will produce a **syntax error** and not translate our program into machine code. Therefore, we will not be able to execute our program. 
 
 ## Python Statements
 
-A sentence in the Python programming language is called a statement. There are various kinds of statements. The most basic ones that we study first are expressions, which result in values, and assignment statements. An assignment has a left-hand side (LHS) and a right-hand side (RHS) and the ``=`` in the middle. For example, ``x = 10`` is an assignment statement. This statement asks the CPU to reserve some memory in RAM, give the name ``x`` to that memory location, and put the value ``10`` in ``x``. This does not exactly mean the equality sign we know from **algebraic expressions**. 
+A sentence in the Python programming language is called a statement. There are various kinds of statements. The most basic ones that we study first are expressions, which result in values and assignment statements. An assignment has a left-hand side (LHS) and a right-hand side (RHS) and the ``=`` in the middle. For example, ``x = 10`` is an assignment statement. This statement asks the CPU to reserve some memory in RAM, give the name ``x`` to that memory location, and put the value ``10`` in ``x``. This does not exactly mean the equality sign we know from **algebraic expressions**. 
+
+## Python Expressions
+
+A program must be written in the correct syntax to be translated by the compiler. The correct syntax follows the rules of the programming language. For example, how a programmer can define a name in a program? Naming rules are defined based on the programming language.
+In addition to rules, there are tools that the Python language gives us to write programs. These tools are keywords, names, constants, and comments. We also learned that names can contain any letter, digit, or _ but cannot start with a digit. Python has a nice shell program, which we can use as a calculator. Starting to write simple programs, we learned that a Python program consists of statements. We learned that there are assignment statements and expressions. Each assignment looks like this: name = expression. For example, ``x = 52`` is correct assignment statement. Each expression must evaluate to a single value, which has a type. 
+
+An expression can have arithmetic operators, which are: ``**, *, /, //, %, +, -`` (given in the order of precedence). Operator precedence means when we have several operations in one expression, those operations with higher precedence are evaluated first. Expressions can include parentheses ``()``, which have the highest possible precedence. Also, when two or more operators of the same level of precedence show up in one expression, we would prioritize left to right. Note that ``+`` and ``-`` each has two meanings. When ``+`` or ``-`` are used as unary operators, they mean positive and negative and have precedence just below ``**``. When used as binary operators, they are treated as addition and subtraction operators and have precedence just below ``*``. 
+
+In addition to regular assignments, Python allows for augmented assignments. For example, we can say: ``x+=5`` instead of ``x = x+5``. Do not forget that an assignment does _not_ mean equality. Remember that the value of any variable can change, but constants remain as they are forever.
 
 As an exercise, without using Python, find out what is the value of ``y`` and what is the value of ``x`` when the CPU finishes the execution of the program below: 
 ```python
@@ -40,14 +49,26 @@ y = 5
 y = y+x
 ```
 
-## Python Expressions
+Note that you can have two types of **errors** in your Python programs. An error is a mistake from the programmer in violating a rule. A syntax error is when you make a mistake in the way you write the program. For example, 
 
-A program must be written in the correct syntax to be translated by the compiler. The correct syntax follows the rules of the programming language. For example, how a programmer can define a name in a program? Naming rules are defined based on the programming language.
-In addition to rules, there are tools that the Python language gives us to write programs. These tools are keywords, names, constants, and comments. We also learned that names can contain any letter, digit, or _ but cannot start with a digit. Python has a nice shell program, which we can use as a calculator. Starting to write simple programs, we learned that a Python program consists of statements. We learned that there are assignment statements and expressions. Each assignment looks like this: name = expression. For example, ``x = 52`` is correct assignment statement. Each expression must evaluate to a single value, which has a type. 
+```python
+x = 2 3
+  File "<stdin>", line 1
+    x = 2 3
+          ^
+SyntaxError: invalid syntax
+```
 
-An expression can have arithmetic operators, which are: ``**, *, /, //, %, +, -`` (given in the order of precedence). Operator precedence means when we have several operations in one expression, those operations with higher precedence are evaluated first. Expressions can include parentheses ``()``, which have the highest possible precedence. Also, when two or more operators of the same level of precedence show up in one expression, we would give priority from left to right. Note that ``+`` and ``-`` each have two meanings. When ``+`` or ``-`` are used as unary operators, they mean positive and negative and have precedence just below ``**``. When they are used as binary operators, they are treated as addition and subtraction operators and have precedence just below ``*``. 
+is a syntax error because the program has no meaning to the compiler in terms of the language grammar. Another type of error that prevents the program from continuing execution is the **runtime error*. Programs with runtime errors do not have grammar errors but would like to do things that cannot be done. For example, the code below has a runtime error because one cannot divide a number by zero (undefined operation). 
 
-In addition to regular assignments, Python allows for augmented assignments. For example, we can say: ``x+=5`` instead of ``x = x+5``. Do not forget that an assignment does _not_ mean equality. Remember that the value of any variable can change, but constants remain as they are forever.
+```python
+5 / 0
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+ZeroDivisionError: division by zero
+```
+
+
 
 ## Python Strings
 
