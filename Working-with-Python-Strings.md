@@ -9,9 +9,21 @@ t = "This is also a string"
 
 Note that a string starts with a quotation mark and ends with it. Each character in a string has an index and indexes start with 0 and end with the _N_-1, where _N_ is the number of characters in the string.
 
-We can apply functions and methods on strings. For example, we can check how many characters are in a string: 
+We can apply functions and methods on strings. For example, we can check how many characters are in a string and print it for the user: 
 
 ```python
 x = input("Enter your name: ")
 print("Your name has", len(x), "characters.")
 ``` 
+
+This program receives a string and stores it in x. Then, ``len(x)`` produces an integer value _N_ equal to the number of characters in ``x``. The print function displays this value on the screen. 
+
+What if we want to know if a string exists in another string? We can use a string **metthod**, which is a function that applies to a value of type string. To find if a string is part of another string, we can use the ``find`` method, which returns the index of ``s`` if ``s`` is in `t` or -1 otherwise: 
+
+```python
+'hello'.find('ll') #returns 2
+'hello'.find('x') #returns -1 
+```
+
+
+
