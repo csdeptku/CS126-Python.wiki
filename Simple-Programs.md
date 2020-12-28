@@ -13,7 +13,7 @@ print(x/y)
 ```
 Remember that the type of division is always ``float``. You cannot divide anything unless it is of a numeric type. 
 
-We can improve this program to also **round** the results up to some decimal points. Luckily, there is a built-in function in Python that can be used to round real numbers to the nearest integer or to some _d_ decimal points: 
+We can improve this program to also **round** the results up to some decimal places. Luckily, there is a built-in function in Python that can be used to round real numbers to the nearest integer or to some _d_ decimal places: 
 
 ```python
 z = round(x/y)
@@ -26,13 +26,13 @@ Here, the round function takes only a single argument, which is a value of type 
 2. If the decimal part is more than 5, then it will round up. 
 3. If the decimal is 5, then it will round to the nearest _even_ number. Example: ``round(1.5)`` and ``round(2.5)`` will evaluate to 2. 
 
-Another way to use the round function is to round the given value up to some decimal points: 
+Another way to use the round function is to round the given value up to some decimal places: 
 
 ```python
 z = round(x/y, 2)
 print(z) 
 ```
 
-The program above will round ``x/y`` to only two decimal points. For example, if ``x/y`` was 1.456, then ``round(x/y,2)`` is 1.46. 
+The program above will round ``x/y`` to only two decimal places. For example, if ``x/y`` was 1.456, then ``round(x/y,2)`` is 1.46. 
 
 
