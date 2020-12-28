@@ -41,6 +41,6 @@ We can also count the occurrences of a string ``s`` in another string ``t`` usin
 x = t.count(s) 
 ```
 
-In this program, x is an integer equal to the number of times ``s`` appeared in ``t``. 
+In this program, ``x`` is an integer equal to the number of times ``s`` appeared in ``t``. 
 
 
