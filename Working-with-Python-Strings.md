@@ -25,5 +25,12 @@ What if we want to know if a string exists in another string? We can use a strin
 'hello'.find('x') #returns -1 
 ```
 
+We can also count the occurrences of a string ``s`` in another string ``t`` using the ``count`` method: 
+
+```python
+x = t.count(s) 
+```
+
+In this program, x is an integer equal to the number of times ``s`` appeared in ``t``. 
 
 
