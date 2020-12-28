@@ -21,9 +21,19 @@ This program receives a string and stores it in x. Then, ``len(x)`` produces an 
 What if we want to know if a string exists in another string? We can use a string **metthod**, which is a function that applies to a value of type string. To find if a string is part of another string, we can use the ``find`` method, which returns the index of ``s`` if ``s`` is in `t` or -1 otherwise: 
 
 ```python
-'hello'.find('ll') #returns 2
-'hello'.find('x') #returns -1 
+'hello world'.find('l') #returns 2
+'hello world'.find('x') #returns -1 
 ```
+
+The ``find`` method searches for ``s`` in ``t`` from left to right and returns the first index of ``s`` in ``t``. 
+We can reverse this by using the ``rfind`` method, which searches for ``s`` in ``t`` but from the right to the left: 
+
+```python
+'hello world'.find('ll') #returns 9
+'hello world'.find('o') #returns 4
+```
+
+Note that ``find`` and ``rfind`` _only_ use nonnegative indexes except when ``s`` is not found. 
 
 We can also count the occurrences of a string ``s`` in another string ``t`` using the ``count`` method: 
 
