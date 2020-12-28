@@ -1,0 +1,17 @@
+A string is a _sequence of characters_. A character could be an English letter, a digit, or a symbol. Emojis, characters of languages other than the English language are all characters. The collection of all possible characters is in the [ASCII](https://ascii.cl/) standard. In Python we can construct a **string literal**, that is, a value of type string. Thus, we can also store strings in variables similar to the numeric types. However, strings are different than numeric types. First, strings consist of a collection of characters. Numeric values can be constructed only from digits and the decimal point. Operations of strings are also different. Some operators that work for numeric types also work for strings but have different meanings. 
+
+To define a string literal, we should use a single or a double quotation mark: 
+
+```python
+s = 'This is a string'
+t = "This is also a string"
+```
+
+Note that a string starts with a quotation mark and ends with it. Each character in a string has an index and indexes start with 0 and end with the _N_-1, where _N_ is the number of characters in the string.
+
+We can apply functions and methods on strings. For example, we can check how many characters are in a string: 
+
+```python
+x = input("Enter your name: ")
+print("Your name has", len(x), "characters.")
+``` 
