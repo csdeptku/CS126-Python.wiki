@@ -43,4 +43,13 @@ x = t.count(s)
 
 In this program, ``x`` is an integer equal to the number of times ``s`` appeared in ``t``. 
 
+Other useful string functions, assuming ``s`` is a string: 
+
+```python
+s.upper()
+s.lower()
+s.captialize()
+s.title()
+``` 
+
 
