@@ -1,4 +1,5 @@
 Check out the Python notes for CS126: 
-* [Fundamentals](https://github.com/csdeptku/CS126-Python/wiki/Programming-Fundamentals) 
-* [Simple Programs](https://github.com/csdeptku/CS126-Python/wiki/Simple-Programs)
-* [Working with Strings](https://github.com/csdeptku/CS126-Python/wiki/Working-with-Python-Strings)
+* [Fundamentals](https://github.com/csdeptku/CS126-Python/wiki/01---Programming-Fundamentals) 
+* [Simple Programs](https://github.com/csdeptku/CS126-Python/wiki/02---Simple-Programs)
+* [Working with Strings](https://github.com/csdeptku/CS126-Python/wiki/03---Working-with-Python-Strings)
+* [Libraries](https://github.com/csdeptku/CS126-Python/wiki/04---Libraries)
