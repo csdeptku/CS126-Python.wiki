@@ -52,4 +52,36 @@ s.captialize()
 s.title()
 ``` 
 
+Strings can be **sliced**. That is, we can extract a part of a string (a slice) and store it in a variable or print it on the screen. 
+String slicing works with string indexes. We can specify a range of indexes to represent a new slice of a string to be extracted. For example, if we want to slice the first half of a string ``s``, we can do the following: 
+
+```python
+n = len(s) //2 
+t = s[0:n] 
+```
+
+In general, a slice ``s[x:y]`` is all the characters in ``s`` starting with index ``x`` until before (excluding) the index ``y``. 
+Example: 
+
+```python
+s = 'hello world'
+t = s[0:5]
+print(t) #This will print 'hello'
+```
+We can use default slicing values. If we are starting with index 0, we can just omit 0. For example, ``s[0:5]`` becomes ``s[:5]``. If we want to go from index ``x`` to the last index in the string, we can write ``s[x:]``. We can also use negative indexes for slicing with the same effect. 
+
+We can use a trick to _reverse_ the characters of a string: 
+
+```python
+s = 'hello'
+print(s[::-1]) #This will print 'olleh'
+```
+
+Other types can be converted to strings. For example, we may need to convert a number from a numeric type to a string type. The following program tries to print the first digit of an integer ``x`` by converting it to a string. Note that to convert a numeric value to a string, we can use the built-in ``str`` function. 
+
+```python
+x = 100
+s = str(x) 
+print(s[0]) 
+```
 
