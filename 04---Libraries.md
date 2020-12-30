@@ -22,8 +22,8 @@ y = math.exp(x)
 y = math.log(x,10)
 y = math.sqrt(x)
 
-r = math.radians(90) #convert x from degrees to radians
-d = math.degrees(r) #convert x from radians to degrees
+r = math.radians(90) #convert from degrees to radians
+d = math.degrees(r) #convert from radians to degrees
 
 math.cos(r) #x is in radians
 math.sin(r)
