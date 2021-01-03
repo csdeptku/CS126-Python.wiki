@@ -1,3 +1,5 @@
+## Basics 
+
 Data is often in the form of a sequence, which is a collection of _things_ that are in a particular order. In Python, data can be in the form of a string, which is a sequence of characters. Data can be also in the form of a **list**, which is a sequence of **data objects**. Each _element_ in a list can be of _any_ type. The syntax for creating a list is quite simple. You can create an empty list or a list with several elements in it.  
 
 ```python
@@ -21,6 +23,29 @@ print(avg)
 
 First, we are using the ``input`` function. The user is supposed to enter the numbers one after the other separated by **spaces**. For example, the user enters ``2 4 5 6 8 10 11 19``. This value is stored as a string in ``S`` since the ``input`` function always returns a string. Next, we will use a method called ``split`` to _split_ a string into a list of elements. To tell the ``split`` method how to split the string, we will specify that each element is separated by a space. Thus, we write ``S.split(' ')``, which specifies the space as a separator argument for ``split``. The result is now a list, which will be stored in ``S``. The list looks like: ``['2', '4', '5', '6', '8', '10', '11', '19']``.
 
-But observe something special about the list above. Its elements are all strings. That means, we cannot perform arithmetic operations on them to calculate their average. For this, we will have to convert the type for each element from string to a numeric type. Luckily, there is a built-in function that can help us achieve this. The ``map(f,v)`` function takes two arguments. One is a function name ``f`` and one is a sequence name ``v``. The ``map`` function applies the given function ``f`` to each element in the sequence ``v``. In our example, we are applying the function ``eval`` to elements of ``S``. ``eval`` is a more general form of ``int`` and ``float``. If an element in ``v`` is a string with only an integer in it, ``eval`` will convert its type to integer. If otherwise, the element has a decimal point, its type will be converted to a float. Finally, ``map`` returns a map object, which is something we do not want to deal with now. Thus, we will apply the ``list`` function to the result of ``map``. In the end, the variable ``L`` will have the value ``[2, 4, 5, 6, 8, 10, 11, 19]``.
+But observe something special about the list above. Its elements are all strings. That means, we cannot perform arithmetic operations on them to calculate their average. For this, we will have to convert the type for each element from string to a numeric type. Luckily, there is a built-in function that can help us achieve this. The ``map(f,v)`` function takes two arguments. One is a function name ``f`` and one is a sequence name ``v``. The ``map`` function applies the given function ``f`` to each element in the sequence ``v``. In our example, we are applying the function ``eval`` to elements of ``S``. ``eval`` is a more general form of ``int`` and ``float``. If an element in ``v`` is a string with only an integer in it, ``eval`` will convert its type to integer. If otherwise, the element has a decimal point, its type will be converted to float. Finally, ``map`` returns a map object, which is something we do not want to deal with now. Thus, we will apply the ``list`` function to the result of ``map``. In the end, the variable ``L`` will have the value ``[2, 4, 5, 6, 8, 10, 11, 19]``.
 
 We're almost done. We have a list of numbers ``L`` for which we want to calculate the average. All we need is a function that gives us the sum of all values in ``L``. This function is called ``sum``. Thus, ``sum(L)/len(L)`` will give us what we need. We can finally print the results. 
+
+## Operations on lists
+
+We can use the concatenation and the repetition operators for lists, similar to strings. That is, one can put two or more lists together using the ``+`` operator and one can produce a new list by repeating the items of an existing list using the ``*`` operator. 
+
+```python
+L = [1,2] + [3,4] #This produces [1,2,3,4]
+L = [0] * 4 #This produces [0,0,0,0]
+```
+
+We can also add or delete items to or from a list. The order of items in a list can be reversed. We can search for an item in a list. We can count the occurrences of an item in a list. Finally, we can find the maximum and the minimum value in a list. Without using the Python compiler, try to produce the values displayed by the following program to check your understanding of lists and their operations.
+
+```python
+L = [1,2]
+L.append(3) #Add element 3 to the end of L.
+L.extend([1,2,4,5]) #Add the list argument to the end of L.
+L.reverse() #Reverse the order of elements in L.
+L.remove(4) #Remove the element 4 from L.
+del L[0] #Delete the first element in L.
+print(L)
+print(max(L), min(L), L.count(1), L.index(2)) 
+```
+
