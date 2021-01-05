@@ -80,3 +80,22 @@ elif abs(guess - x) >= 8:
 else:
    print('Try harder 🧐') 
 ```
+
+Finally, we will add a little bit of randomness to this program. We won't fix the value of ``x`` to 3. Instead, we'd like to pick a random integer in a specific range and assign it to ``x``. Luckily, Python has a library for that, which is called ``random``. We can use one of the functions defined in ``random`` to pick an integer value in a specific range of our choice. 
+
+```python
+import random 
+x = random.randint(0,10) 
+guess = int(input('Guess the value of x: ')) 
+if guess == x: 
+   print('You made it 😄')
+elif abs(guess - x) <= 2: 
+   print("You're very close 😅")
+elif abs(guess - x) >= 8: 
+   print("You're very far away 🙃")
+else:
+   print('Try harder 🧐') 
+```
+
+This program first picks a random integer in the range [0,10] and assign it to ``x``. Then, it continues as before and checks the user's guess. Try it on your computer and have fun. 
+
