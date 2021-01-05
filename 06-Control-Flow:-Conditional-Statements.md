@@ -1,0 +1,82 @@
+## Boolean values
+
+The CPU executes the instructions of a program as a sequence in the order written by the programmer. Execution of a Python program starts with the first line of code and ends with the last line of code; each line is executed. In many programs, the programmer wants to _control the flow_, that is, to change the order of execution according to some specific logic. This happens in our real lives. For example, when we are offered a dish, ideally, we would eat only _if_ we feel hungry (assuming we never eat if we're full!). Therefore, some of our actions depend if a specific condition is *true*. Another example is that we go to work everyday _if_ there is no holiday and we are not on leave. Thus, sometimes our conditions are complex and consist of multiple subparts. Many programming languages do allow us to specify conditions based on *truth values*. If a condition is _true_ something happens, and if a condition is _false_ something _else_ happens. 
+
+To write conditional statements, we must first understand how truth is specified in Python. 
+In Python, we have a simple type for specifying truth, which we call the [_Boolean_](https://en.wikipedia.org/wiki/George_Boole) type. A variable can have a Boolean type. Some expressions evaluate to Boolean values. There are two Boolean values: **True** and **False** (both keywords). We can assign a Boolean value to a variable, and we can also construct Boolean expressions. 
+
+```python
+x = True 
+y = 1 > 2 
+```
+
+A binary relational operator (``<``, ``>``, ``<=``, ``>=``, ``==``, ``!=``) specifies a relation between two objects and results in a Boolean value. As shown in the example above, the value of ``x`` is ``True, `` but the value of ``y`` is ``False`` because 1 is not greater than 2.
+We can also specify compound relations. In this case, a condition may consist of two or more sub-conditions. 
+
+```python
+z = a > b and a > c
+``` 
+
+In the program above, we're using the ``and`` operator, a logical operator. There are three of them: ``and``, ``or``, and ``not``. We can use the logical operators to connect multiple conditions and create a _single_ final Boolean value. The value of ``z`` in the statement above depends on the numeric values of ``a``, ``b``, and ``c``. 
+
+We can also use _membership_ operators: ``in`` and ``not in``. These are used with sequence types. For example, we can use ``in`` to check if a particular element is in a list. 
+
+```python
+x = 'a' in 'hello'
+y = 1 in [1,2,3,4]
+```
+
+The value of ``x`` is ``False``, but ``y`` is ``True``. Having these operators helps in establishing conditional statements, which we will study next. 
+
+## Conditional statements
+
+A conditional statement has several forms. One simple conditional statement is the ``if``-statement. One can _specify_ for the computer to check if a specific condition is true and do something accordingly. For example, the following program asks the user to guess the value of ``x``, a nonnegative integer less than 10. If the user answers correctly, the program cheers the user.  
+
+```python
+x = 3 
+guess = int(input('Guess the value of x: '))
+if guess == x: 
+   print('You made it! ✌️')
+```
+As you can see, we should use the ``if`` keyword followed by a condition that evaluates to a Boolean value (either ``True`` or ``False``) followed by a colon. If the condition is true, we want to tell the computer to execute some statements. These statements are below the ``if``-statement with a mandatory indentation. Note that the ``print`` statement is only executed if ``guess`` is equal to ``x``. The double equal sign indicates _equality_ instead of the single equal sign, which means _assignment_. 
+
+We want to make our program more interesting. We want to say something to the user when the user's guess is _not_ correct. In that case, Python's ``if``-statement can be completed with an ``else``-statement. 
+
+```python
+x = 3 
+guess = int(input('Guess the value of x: '))
+if guess == x: 
+   print('You made it 😄')
+else: 
+   print('Try harder 🧐') 
+```
+
+If ``guess`` is equal to ``x``, the first ``print`` statement is executed. Otherwise, the second ``print`` statement is executed. It's impossible that both statements are executed since ``else`` is the opposite of ``if``. 
+This program can be even more interesting. We want to hint to the user that even though the guess was not correct, the value of ``guess`` was very close to ``x``. So, if the difference between ``guess`` and ``x`` is less than two, the user is very close. Otherwise, the user must try harder. In this case, we have three cases, so we need something more than ``if`` and ``else``. We can use an ``elif`` to accomplish this task. 
+
+```python
+x = 3 
+guess = int(input('Guess the value of x: ')) 
+if guess == x: 
+   print('You made it 😄')
+elif abs(guess - x) <= 2: 
+   print("You're very close 😅")
+else:
+   print('Try harder 🧐') 
+```
+
+In this program, the computer first checks if ``guess == x``. If this was true, both ``elif`` and ``else`` will not be executed as if they did not exist. If ``guess`` is not equal to ``x``, the computer first checks if ``abs(guess - x) <= 2`` is true. If it was true, it will execute the ``print`` statement beneath it and will forget about ``else``. If both ``if`` and ``elif`` were not true, the program _will_ execute the ``else`` statement for sure. 
+Another version of the program adds one more ``elif`` to tell the user that the guessed value is too far from the actual value. We assume if the difference between ``guess`` and ``x`` is 8 or more, then the user is way too far away. 
+
+```python
+x = 3 
+guess = int(input('Guess the value of x: ')) 
+if guess == x: 
+   print('You made it 😄')
+elif abs(guess - x) <= 2: 
+   print("You're very close 😅")
+elif abs(guess - x) >= 8: 
+   print("You're very far away 🙃")
+else:
+   print('Try harder 🧐') 
+```
