@@ -99,3 +99,38 @@ else:
 
 This program first picks a random integer in the range [0,10] and assign it to ``x``. Then, it continues as before and checks the user's guess. Try it on your computer and have fun. 
 
+## String and List Comparisons 
+
+We can compare two strings using relational operators. This is because characters are represented as numbers in memory. Each character that we can include in a string is stored as a number. For example, 'a' is 97, 'b' is 98, and so on. Since small letters and capital letters are different in Python, their numeric values are also different. For example, 'A' is 65. To know the numeric representation of characters we can use a built-in function called ``ord(x)``, where ``x`` is a single-character string. The value returned from ``ord(x)`` is the numeric representation of the character in ``x``. The numeric representation is based on the [ASCII table](https://www.cs.cmu.edu/~pattis/15-1XX/common/handouts/ascii.html), which designates an integer to represent a character. Even emojis are represented as numeric values because they are made of several ASCII characters. 
+
+Given that strings are actually numbers in memory, Python allows us to compare them. Try the following ``if``-statements to know how they are compared. 
+
+```python
+if 'a' > 'A': 
+   print('a is greater than A')
+if 'z' < 'x':
+   print('z is less than x') 
+```
+
+What if we want to compare strings with multiple characters? To compare a string ``T`` with a string ``S``, Python compares the first ``n = min(len(T),len(S))`` characters of ``T`` with those of ``S`` starting from the first character on the left. If the compared characters are equal, then ``T`` and ``S`` are equal. Otherwise, the relationship between ``S`` and ``T`` is based on the first character of the ``n`` characters that are different in ``T`` and ``S``. When two strings have the same ``n`` characters, the one with _more_ characters becomes the bigger. 
+
+```python
+T = 'abc'
+S = 'az'
+x = T < S
+y = '1200' > '160'
+```
+
+In the program above, the value of ``x`` is ``True`` because ``T`` and ``S`` differ in the second character where ``b`` is less than ``z``. Therefore, ``T`` is less than ``S``. Similarly, the value of ``y`` is ``False`` because the two strings ``1200`` and ``160`` differ in ``2`` and ``6`` where ``6 > 2``. 
+
+Lists are not different than strings in relational comparisons. The following program shows this. 
+
+```python
+T = [1,2,6]
+S = [1,2]
+x = T > S
+y = [1,6] < [1,2]
+```
+The value of ``x`` is ``True`` here because ``[1,2,6]`` has more elements than ``[1,2]`` although the first two elements of ``T`` are equal to the elements of ``S``. The value of ``y`` is ``False`` because ``6 > 2``. 
+
+
