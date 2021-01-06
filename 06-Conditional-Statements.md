@@ -112,7 +112,7 @@ if 'z' < 'x':
    print('z is less than x') 
 ```
 
-What if we want to compare strings with multiple characters? To compare a string ``T`` with a string ``S``, Python compares the first ``n = min([len(T),len(S)])`` characters of ``T`` with those of ``S`` starting from the first character on the left. If the compared characters are equal, then ``T`` and ``S`` are equal. Otherwise, the relationship between ``S`` and ``T`` is based on the first character of the ``n`` characters that are different in ``T`` and ``S``. When two strings have the same ``n`` characters, the one with _more_ characters becomes the bigger. 
+What if we want to compare strings with multiple characters? To compare a string ``T`` with a string ``S``, Python compares the first ``n = min(len(T),len(S))`` characters of ``T`` with those of ``S`` starting from the first character on the left. If the compared characters are equal, then ``T`` and ``S`` are equal. Otherwise, the relationship between ``S`` and ``T`` is based on the first character of the ``n`` characters that are different in ``T`` and ``S``. When two strings have the same ``n`` characters, the one with _more_ characters becomes the bigger. 
 
 ```python
 T = 'abc'
