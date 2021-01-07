@@ -29,8 +29,8 @@ The ``find`` method searches for ``s`` in ``t`` from left to right and returns t
 We can reverse this by using the ``rfind`` method, which searches for ``s`` in ``t`` but from the right to the left: 
 
 ```python
-'hello world'.rfind('ll') #returns 9
-'hello world'.rfind('o') #returns 4
+'hello world'.rfind('l') #returns 9
+'hello world'.rfind('o') #returns 7
 ```
 
 Note that ``find`` and ``rfind`` _only_ use nonnegative indexes except when ``s`` is not found. 
