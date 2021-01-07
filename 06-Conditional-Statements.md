@@ -36,7 +36,7 @@ A conditional statement has several forms. One simple conditional statement is t
 x = 3 
 guess = int(input('Guess the value of x: '))
 if guess == x: 
-   print('You made it! ✌️')
+   print('You made it!')
 ```
 As you can see, we should use the ``if`` keyword followed by a condition that evaluates to a Boolean value (either ``True`` or ``False``) followed by a colon. If the condition is true, we want to tell the computer to execute some statements. These statements are below the ``if``-statement with a mandatory indentation. Note that the ``print`` statement is only executed if ``guess`` is equal to ``x``. The double equal sign indicates _equality_ instead of the single equal sign, which means _assignment_. 
 
