@@ -5,3 +5,4 @@ Check out the Python notes for CS126:
 * [Libraries](https://github.com/csdeptku/CS126-Python/wiki/04---Libraries)
 * [Lists](https://github.com/csdeptku/CS126-Python/wiki/05-Lists)
 * [Conditional Statements](https://github.com/csdeptku/CS126-Python/wiki/06-Conditional-Statements)
+* [Repetition Statements](https://github.com/csdeptku/CS126-Python/wiki/07-Repetition)
