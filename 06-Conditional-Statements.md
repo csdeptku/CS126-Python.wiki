@@ -133,4 +133,37 @@ y = [1,6] < [1,2]
 ```
 The value of ``x`` is ``True`` here because ``[1,2,6]`` has more elements than ``[1,2]`` although the first two elements of ``T`` are equal to the elements of ``S``. The value of ``y`` is ``False`` because ``6 > 2``. 
 
+## Using Boolean-valued methods 
 
+There are methods that return Boolean values. Strings have such methods, which can be very useful. Suppose that we would like to write a program to decide if a given string has a numeric value (either integer or a float value). This can be done using some String methods. 
+First, as usual, we'd receive the string from the user. Then, we can simply check if the string contains only digits by using a method called ``S.isdigit()``, which returns ``True`` only if all the characters in the string ``S`` are digits. 
+
+```python
+S = input()
+if S.isdigit():
+   print(S,'is a number')
+else:
+   print(S,'is not a number')
+```
+
+If you try this program with the string ``"10"``, it will print ``10 is a number``, but what if we enter ``10.5``? It will print ``10.5 is not a number``. The reason is that ``10.5`` has the decimal point in it, which is not a digit. To go around this problem, we can use another method ``S.replace(x,y)``, where ``S``, ``x``, and ``y`` are all strings. This method replaces _every_ occurrence of ``x`` with ``y`` in the string ``S`` and returns the resulting string as a _new_ value. 
+
+```python
+S = input()
+if S.replace('.','').isdigit():
+   print(S,'is a number')
+else:
+   print(S,'is not a number')
+```
+
+This time, with an input of ``10.5``, we will get ``10.5 is a number``. We replaced every occurrence of ``'.'`` with an empty string ``''``. The resulting string only includes the digits so we can decide if ``S`` is a numeric value. 
+
+Other useful Boolean-valued methods for strings: 
+* ``str.endswith(x)`` does ``str`` end with ``x``? 
+* ``str.isalnum()`` does ``str`` contain only English alphabet characters or numeric characters?
+* ``str.isalpha()`` does ``str`` contain only English alphabet characters?
+* ``str.isdigit()`` is ``str`` a digit?
+* ``str.islower()`` is ``str`` lower case?
+* ``str.isupper()`` is ``str`` upper case?
+* ``str.isspace()`` does ``str`` contain only spaces?
+* ``str.startswith(x)`` does ``str`` start with ``x``?
