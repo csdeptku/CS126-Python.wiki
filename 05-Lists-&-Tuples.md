@@ -49,3 +49,19 @@ print(L)
 print(max(L), min(L), L.count(1), L.index(2)) 
 ```
 
+## Tuples (immutable sequences)
+
+Similar to lists, a tuple is a sequence of any objects. Tuples are different from lists in that they are _immutable_. That is, once we define a tuple, we cannot add to it or remove anything from it. 
+
+```python
+t = (1,2,3,4)
+print(len(t))
+print(sum(t)) 
+s = 5,6,7,8 
+print(t+s) 
+print(t.index(2))
+``` 
+
+A tuple can be defined using parentheses, separating each object with a comma. However, parentheses are optional, we can just use commas. 
+Standard concatenation and repetition operators do work with tuples, similar to lists and strings. However, methods such as ``append`` or ``remove`` are not defined for tuples. 
+
