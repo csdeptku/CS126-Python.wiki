@@ -3,6 +3,6 @@ Check out the Python notes for CS126:
 * [Simple Programs](https://github.com/csdeptku/CS126-Python/wiki/02---Simple-Programs)
 * [Working with Strings](https://github.com/csdeptku/CS126-Python/wiki/03---Working-with-Python-Strings)
 * [Libraries](https://github.com/csdeptku/CS126-Python/wiki/04---Libraries)
-* [Lists](https://github.com/csdeptku/CS126-Python/wiki/05-Lists)
+* [Lists & tuples](https://github.com/csdeptku/CS126-Python/wiki/05-Lists-&-Tuples)
 * [Conditional Statements](https://github.com/csdeptku/CS126-Python/wiki/06-Conditional-Statements)
 * [Repetition Statements](https://github.com/csdeptku/CS126-Python/wiki/07-Repetition)
