@@ -150,13 +150,13 @@ If you try this program with the string ``"10"``, it will print ``10 is a number
 
 ```python
 S = input()
-if S.replace('.','').isdigit():
+if S.replace('.','').isdigit() and s.count('.') < 2:
    print(S,'is a number')
 else:
    print(S,'is not a number')
 ```
 
-This time, with an input of ``10.5``, we will get ``10.5 is a number``. We replaced every occurrence of ``'.'`` with an empty string ``''``. The resulting string only includes the digits so we can decide if ``S`` is a numeric value. 
+This time, with an input of ``10.5``, we will get ``10.5 is a number``. We replaced every occurrence of ``'.'`` with an empty string ``''``. The resulting string only includes the digits so we can decide if ``S`` is a numeric value. The program also prevents strings with more than one dot to be reported as numeric. This is done with the condition ``s.count('.') < 2``, which checks if the number of dots in the string is less than 2. 
 
 Other useful Boolean-valued methods for strings: 
 * ``str.endswith(x)`` does ``str`` end with ``x``? 
