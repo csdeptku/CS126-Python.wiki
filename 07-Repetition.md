@@ -94,4 +94,28 @@ while True:
 print('Good bye') 
 ```
 
-In this program, the loop is only broken when the value is negative. However, the ``continue`` statement breaks the iteration when the value is not divisible by 2. As a result, the ``print`` function inside the ``while``-loop is only executed when the value of 2 is divisble by 2. 
+In this program, the loop is only broken when the value is negative. However, the ``continue`` statement breaks the iteration when the value is not divisible by 2. As a result, the ``print`` function inside the ``while``-loop is only executed when the value of 2 is divisible by 2. 
+
+
+## A complete guessing game
+
+Continuing the [guessing game](https://github.com/csdeptku/CS126-Python/wiki/06-Conditional-Statements) that we described earlier, we would like to give the user a chance to play again and guess the number that the computer picks. To do this, we will have to use a loop. 
+
+```python
+import random 
+x = random.randint(0,10) 
+while True: 
+   guess = int(input('Guess the value of x: ')) 
+   if guess == x: 
+      print('You made it 😄')
+      break 
+   elif abs(guess - x) <= 2: 
+      print("You're very close 😅")
+   elif abs(guess - x) >= 8: 
+      print("You're very far away 🙃")
+   else:
+      print('Try harder 🧐') 
+``` 
+
+This program continues as long as the user has _not_ guessed the value of ``x`` correctly. Notice the first condition where we check if ``guess`` is equal to ``x``. In this case, the user has guessed the value correctly. Here, we break the loop as the game is over. However, if the user did not guess the value correctly, we keep giving the user a hint and asking for a new value until the user can correctly find the value that the computer randomly generated. 
+As an exercise, modify the program above to only give the user 5 attempts to guess the correct value. 
