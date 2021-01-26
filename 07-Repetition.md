@@ -103,7 +103,7 @@ Continuing the [guessing game](https://github.com/csdeptku/CS126-Python/wiki/06-
 
 ```python
 import random 
-x = random.randint(0,10) 
+x = random.randint(0,30) 
 while True: 
    guess = int(input('Guess the value of x: ')) 
    if guess == x: 
