@@ -54,3 +54,44 @@ while i < N:
 ```
 
 This program receives a list of numeric values from the user. Then, the variable ``s``, called the accumulator, keeps track of the sum of the values in the list that we have checked so far. The iterator ``i`` helps us to go through each element in ``L`` as it starts with index 0 and ends with index ``len(L)-1``. The end is specified in the condition of the while loop (``i < N``). Inside the while loop, we add the current element in ``L`` to our accumulator ``s``. To progress towards the end of the list, we advance the iterator by adding one to it. 
+
+## Infinite loops 
+
+An infinite loop is a loop that never ends. That means, the condition used in the loop never becomes _False_. Recall that we have to always specify how a loop proceeds towards the end. The end of the loop is when its condition is _False_.
+
+```python
+while True: 
+   value = int(input('Enter a value: ')) 
+print('Good bye') 
+```
+
+This program has an infinite loop because the condition for the loop is _True_, which is impossible to become _False_. The reason is that _True_ is a direct Boolean value, not an expression that can be changed. So, this program keeps asking for new input in each _iteration_ of the loop. An iteration is a full execution of the body of the loop (that is, the statements inside the loop). Notice that the last statement in this program is never executed and the sentence "Good bye" will never be printed on the screen. 
+
+## Break & Continue
+
+There are ways to _break_ an infinite loop, making infinite loops actually useful. One is the use of the ``break`` statement, which can be placed inside a loop, causing the loop iteration to stop and the execution to move to the statement after the loop. 
+
+```python
+while True: 
+   value = int(input('Enter a value: ')) 
+   if value == -1: 
+      break
+print('Good bye') 
+```
+
+In this program, the break statement is used after checking a _sentinel value_, which is a value that is used to determine whether we should end the execution of a while loop. The program keeps iterating until the user enters ``-1``, making the ``if``-statement to be executed. Inside the ``if``-statement, the ``break`` statement stops the execution of the while loop immediately. Then, the computer executes the print function and terminates the program. 
+
+Another way to change the way a loop is executed is to use the ``continue`` statement. The ``continue`` statement works similar to the ``break`` statement in that it will immediately stop the execution of the _current_ statement. However, instead of breaking the loop and executing the statements after the loop, it will just _continue_ to the next iteration. 
+
+```python
+while True: 
+   value = int(input('Enter a value: ')) 
+   if value < 0: 
+      break
+   if value % 2 != 0:
+      continue
+   print(value)  
+print('Good bye') 
+```
+
+In this program, the loop is only broken when the value is negative. However, the ``continue`` statement breaks the iteration when the value is not divisible by 2. As a result, the ``print`` function inside the ``while``-loop is only executed when the value of 2 is divisble by 2. 
