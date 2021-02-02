@@ -119,3 +119,28 @@ while True:
 
 This program continues as long as the user has _not_ guessed the value of ``x`` correctly. Notice the first condition where we check if ``guess`` is equal to ``x``. In this case, the user has guessed the value correctly. Here, we break the loop as the game is over. However, if the user did not guess the value correctly, we keep giving the user a hint and asking for a new value until the user can correctly find the value that the computer randomly generated. 
 As an exercise, modify the program above to only give the user 5 attempts to guess the correct value. 
+
+## For-loop 
+
+Similar to the while loop, we can write a repetition using a for-loop, which works well with sequences. There are two ways of using a for-loop with sequences. One way is to loop through the elements of a sequence by making a copy of an element in each iteration. The other way is to use an index to loop through the elements of a sequence, similar to an index-based while-loop. 
+For example, consider a loop that goes through the elements of a list of strings to convert each element to a numeric object. We could do (this)[https://github.com/csdeptku/CS126-Python/wiki/05-Lists-&-Tuples] using the map function or we could do it using a for-loop.  
+
+```python
+L = input('Enter a list of numbers:').split()
+n = len(L)
+for i in range(0,n):
+   L[i] = eval(L[i]) 
+```
+
+Notice the use of the range function. Given the two arguments to the ``range(x,y)`` function, it generates a sequence of elements from `x` to `y` excluding `y`. The variable ``i`` in the for-loop refers to an element from the sequence produced by ``range(0,n)``. The for loop starts with the first element in ``range(x,y)``. After each iteration, the loop automatically checks if there are more elements in ``range(x,y)``. If not, the loop stops. Otherwise, ``i`` is assigned to the next element of ``range(x,y)`` and continues with a new iteration. 
+
+Another way to use for-loops is to work directly on a sequence. To do this for the program above, we need to loop through the elements of ``L`` and construct a new list with the converted type. 
+
+ ```python
+L = input('Enter a list of numbers:').split()
+M = [] 
+for x in L:
+   M.append(eval(x))
+```
+
+The reason is to store the converted element in a new list is because the for-loop does not give us access to the actual elements of ``L``. The variable ``x`` is only a _copy_ of the current element of ``L``. 
