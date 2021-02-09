@@ -6,3 +6,4 @@ Check out the Python notes for CS126:
 * [Lists & tuples](https://github.com/csdeptku/CS126-Python/wiki/05-Lists-&-Tuples)
 * [Conditional Statements](https://github.com/csdeptku/CS126-Python/wiki/06-Conditional-Statements)
 * [Repetition Statements](https://github.com/csdeptku/CS126-Python/wiki/07-Repetition)
+* [Functions](https://github.com/csdeptku/CS126-Python/wiki/08-Functions)
