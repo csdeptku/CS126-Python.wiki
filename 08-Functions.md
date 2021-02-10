@@ -33,3 +33,31 @@ def f():
 ```
 
 ``f`` is only used to print a message when needed. This is useful to only call ``f`` to produce the message instead of repeating the message throughout the program. When we need to change the message, we only have to change the _body_ of the function ``f`` to include the updated message. 
+
+## A function to split a string
+
+We're required to write a function that receives a string ``S`` and a separator string ``sep`` and returns a list by splitting ``S`` according to the separator ``sep``. For example, given ``"hello-world"`` as ``S`` and ``"-"`` as ``sep``, the function returns ``['hello','world']``. This function works similar to the ``split`` method for strings. 
+
+To solve this problem, after understanding it, we must design a solution for it. Our design is realized in the following steps. 
+Assume ``L`` is an empty list and ``T`` is an empty string. 
+
+1. For each character ``c`` in ``S``.  
+* If ``c`` is not ``sep``, add it to a temporary variable ``T``. 
+* If ``c`` is ``sep``, add ``T`` to the list ``L`` and reset ``T`` to an empty string.
+2. Return ``L``
+
+Our design is now ready to be translated to Python. 
+
+```python
+def split(S,sep):
+   L=[]
+   T=''
+   S+=sep
+   for c in S:
+      if c != sep:
+         T+=c
+      else:
+         L.append(T)
+         T=''
+   return L
+```
