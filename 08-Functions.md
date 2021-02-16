@@ -61,3 +61,60 @@ def split(S,sep):
          T=''
    return L
 ```
+
+## Optional parameters 
+
+A function can have optional parameters. That is, parameters that have default values do not need to receive arguments from a function call. 
+
+```python 
+from math import sqrt, inf
+
+def f(x,y,a=inf,b=inf):
+   s,t = 0,0
+   if a < inf:
+      s = x+y*a
+   if b < inf:
+      t = x+y*2*sqrt(b)
+   return s,t,x+y
+
+print(f(2,5))
+print(f(2,5,b=4))
+print(f(2,5,a=2,b=4))
+```
+
+In this program, ``a`` and ``b`` are optional parameters. If the call does not supply arguments for either ``a`` or ``b``, they'd be assigned ∞. Otherwise, they will receive the value of the provided arguments. For example, in the first print, no value is provided for ``a`` or ``b``. In this case, both are assumed to be ∞. In the second print, only ``b`` has an argument while ``a`` remains ∞. Finally, in the last print, both ``a`` and ``b`` receive values from the call. 
+
+Notice that this function can return multiple variables. The ``return`` statement constructs a tuple with the value of ``s``, ``t``, and ``x+y`` and returns it to the call. The value received by the call is a tuple and can be used accordingly. 
+
+## Scope of variables
+
+Python has a way to tell which variables are _visible_ where. That is, if a specific variable name ``x`` appears in multiple locations in the program, we'd like to know if each appearance points to a different location in memory. The _scope_ of a variable determines when a variable is visible. This concept is directly related to functions. This is because a function creates a new scope in which we can reuse variable names from other scopes. This can be easier to understand with an example. 
+
+```python
+x = 10
+
+def f(x):
+   x = 2
+
+def g():
+   print(x)
+
+def h():
+   global x
+   x = 4
+
+g()
+f(x)
+print(x)
+h()
+print(x)
+```
+This program outputs 10 10 2. We can observe that ``x`` appears in multiple scopes. First, ``x`` is a global variable with a value of 10. This variable occupies a memory cell, which holds 10. Next, when we call ``g()``, we see that ``g()`` can _see_ the variable ``x`` because ``x`` is global. If ``g`` had defined a variable with the same name, then ``g`` would only see its own _local_ copy, which we call a _local variable_. 
+Next, we see that calling ``f(x)`` does not affect the value of the global variable ``x``. Although, ``f`` appears to modify ``x``, since ``x = 2`` is seen by the compiler as the definition of a new variable, then ``f`` can only see its local variable ``x``, which points to a memory location holding 2, but cannot see the global variable ``x``, which points to a memory location holding 10. After that, we see that ``h`` uses the keyword ``global``. This is used only when a function wants to _modify_ the value of a global variable. In this case, the function declares that a variable is used as a global variable and can change its value using an assignment. This is why the last ``print`` outputs 4 on the screen. 
+
+The basic scope rules are summarized below. 
+ 
+1. A variable defined outside any function is a global variable. 
+2. Each function can reuse the names of global variables for its own local variables.
+3. A function ``g`` can use the value of a global variable if ``g`` itself does not declare a (local) variable with the same name.
+4. A function ``g`` can declare that a variable ``x`` is global using the ``global`` keyword. Then, any assignment to ``x`` would change the value of the global variable ``x``. 
