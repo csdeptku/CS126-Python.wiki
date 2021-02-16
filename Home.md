@@ -7,3 +7,4 @@ Check out the Python notes for CS126:
 * [Conditional Statements](https://github.com/csdeptku/CS126-Python/wiki/06-Conditional-Statements)
 * [Repetition Statements](https://github.com/csdeptku/CS126-Python/wiki/07-Repetition)
 * [Functions](https://github.com/csdeptku/CS126-Python/wiki/08-Functions)
+* [Processing Data](https://github.com/csdeptku/CS126-Python/wiki/09-Processing-Data)
