@@ -29,6 +29,13 @@ Similar to natural (human) languages, computer programming languages have specif
 
 The basic ingredients of a computer program are the software and the language tools that are available to us to _write_ and _execute_ programs. A program is a file that contains _instructions_ for a computer to be executed. Executing an instruction means performing the task that was required. For example, we may want the computer to produce the result of dividing 1200 by 67. To do this, we need to first write a program that tells the computer to do the division. Sometimes we can use existing tools in a programming language to just ask the computer to perform a specific operation like division. Sometimes we need to give the computer complex instructions that cannot be expressed simply by tools available in a language. In those cases, we need to supply the computer with detailed step-by-step instructions to execute the task. Once we write the program, we will need to ask the compiler to translate it to machine language and then ask the operating system to execute our program. When executing our instructions, the CPU will not understand what our intentions are. The CPU will perform exactly what we have asked it to do even if our program contained the wrong sequence of instructions. For example, we may want to write a program to receive two numbers ``x`` and ``y`` from the user and display their sum on the screen. If we instead, by mistake, ask the CPU to compute ``x-y`` and display it on the screen, the CPU will just do that. Thus, it's important to make sure that we write programs that follow the correct grammar of the language we are using and they also ask the CPU to exactly perform what we wish to see as the final outcome. 
 
+The basic ingredients that we would like to know about are: 
+1. Python statements that describe the instructions,
+2. variables and their roles in using the RAM, 
+3. expressions to compute values from other values, 
+4. conditionals that allow us to tell the computer how to make decisions, 
+5. repetition statements that allow us to tell the computer how to repeat some statements, and
+6. files and their roles in utilizing the secondary storage. 
 
 ## Python Statements
 
