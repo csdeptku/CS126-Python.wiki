@@ -19,7 +19,7 @@ Application of Step 1: The available inputs are two integers _N_ and _D_. The re
 
 Application of Step 2: How should we think about solving this problem? Should we start by coding some Python? No! We will need to think about what sort of memory do we need, what decisions should we make, and what needs to be repeated to solve the problem. The best way to think about designing a solution is to imagine that we do not have access to any computers. How could we do this using paper and pencil? 
 
-First, we need to hold the two input numbers in memory so the computer does not forget about them. For this, we will need two simple variables. Second, we need to check (decision making) if _D_ is zero. In that case, we cannot compute _q_ or _r_. Next, we would like to see if _N_ == _D_. In this case, _q = 1_ and _r = 0_. After that, we need to know if _N_ < _D_. In this case, whatever the value of _D_, _r = N_ and _q = 0_. We're now left with the case that _N > D_.  **Assume** that both _N_ and _D_ are positive numbers. How should we find _q_ and _r_? Here, we need to find the number _q_ such that _q+1 > N_. This is a perfect repetition problem. That is, we need to start by some initial value _i_ and increment _i_ until _i_ is no longer less than _N_. At this point, we have found both _q_ and _r_. 
+First, we need to hold the two input numbers in memory so the computer does not forget about them. For this, we will need two simple variables. Second, we need to check (decision making) if _D_ is zero. In that case, we cannot compute _q_ or _r_. Next, we would like to see if _N_ == _D_. In this case, _q = 1_ and _r = 0_. After that, we need to know if _N_ < _D_. In this case, whatever the value of _D_, _r = N_ and _q = 0_. We're now left with the case that _N > D_.  **Assume** that both _N_ and _D_ are nonnegative. How should we find _q_ and _r_? Here, we need to find the number _q_ such that _q+1 > N_. This is a perfect repetition problem. That is, we need to start with some initial value _i_ and increment _i_ until _i_ is no longer less than _N_. At this point, we have found both _q_ and _r_. 
 
 Here's a simple example: 
 Imagine you are given _N=17_ and _D=3_. Start with _i = 1_. We know that _i×D < N_. So, it's safe to increment _i_. Now, with _i = 2_, we have _i×D = 6 < 17_. We can now go to _i = 3_ so that _i×D = 9 < 17_. We continue this until we have _i = 6_ and that _i×D = 18 > N_. Now that we exceeded _N_, we know that _q = 5_ and _r = N - q×D = 2_. 
@@ -33,9 +33,9 @@ def divider(N,D):
    q,r=0,0
    if D==0: 
       raise ValueError('Division by zero!')
-   if abs(N) < abs(D):
+   if N < D:
       return 0,N
-   if abs(N) == abs(D): 
+   if N == D: 
       return D,0 
    i = 1
    while i*D <= N: 
