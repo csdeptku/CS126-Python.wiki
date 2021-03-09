@@ -8,7 +8,7 @@ To think about numerical problems, we can use a simple recipe of four steps:
 1. Understand the problem, the available input **X**, and the required output **Y**. 
 2. Design a solution involving the use of input/output, decision-making, and repetition. 
 3. Translate your solution in the programming language you want to use. 
-4. Test your program with various inputs to make sure the required output **Y**. 
+4. Test your program with various inputs to make sure the required output **Y** is produced. 
 
 If we follow these steps correctly, we can surely improve our programming results. We can go through the four steps using a simple example of writing a program to divide x by y. Note that, for simplicity, we will make assumptions and the program we will write is by no means complete. 
 Here's the description of the problem that we need to understand as required by Step 1: 
