@@ -7,5 +7,6 @@ Check out the Python notes for CS126:
 * [Conditional Statements](https://github.com/csdeptku/CS126-Python/wiki/06-Conditional-Statements)
 * [Repetition Statements](https://github.com/csdeptku/CS126-Python/wiki/07-Repetition)
 * [Functions](https://github.com/csdeptku/CS126-Python/wiki/08-Functions)
-* [Processing Data](https://github.com/csdeptku/CS126-Python/wiki/09-Processing-Data)
-* [Sets & Dictionaries](https://github.com/csdeptku/CS126-Python/wiki/10-Sets-and-Dictionaries)
+* [Problem Solving](https://github.com/csdeptku/CS126-Python/wiki/09-Problem-Solving)
+* [Processing Data](https://github.com/csdeptku/CS126-Python/wiki/10-Processing-Data)
+* [Sets & Dictionaries](https://github.com/csdeptku/CS126-Python/wiki/11-Sets-and-Dictionaries)
