@@ -10,7 +10,12 @@ To think about numerical problems, we can use a simple recipe of four steps:
 3. Translate your solution in the programming language you want to use. 
 4. Test your program with various inputs to ensure the required output **Y** is produced. 
 
-If we follow these steps correctly, we can surely improve our programming results. We can go through the four steps using a simple example of writing a program to divide x by y. Note that, for simplicity, we will make assumptions, and the program we will write is by no means complete. 
+If we follow these steps correctly, we can surely improve our programming results. 
+The programmer should follow the steps in the given order. First, we start with understanding what is required from us. This helps to avoid so many mistakes that could arise from misunderstanding the required solution. Second, we will need to imagine a solution for the problem, often thinking there was no digital computer to solve the problem. How would we approach the problem as humans? We can also write down some sketches of the _design_ or write in plain natural language the steps we need to take to solve the problem. It often helps to take a few example inputs and workout the output on them. Third, once we have a clear plan for our solution, we can write it down in the Python programming language (or some other language of choice). This requires mastering basic elements and tools available in the language. At this point, when a programmer tries to solve problems using computers, we'd assume the programmer is comfortable with using various language tools. Finally, when we have our code, we need to check if it works. This is what we call the testing stage. There is a lot of science in testing, but we will need to go into those details at this point. We just need to make sure that there are no compile or runtime errors and that our program works with obvious input examples. 
+
+## The long division problem
+
+We can go through the four steps using a simple example of writing a program to divide x by y. Note that, for simplicity, we will make assumptions, and the program we will write is by no means complete. 
 Here's the description of the problem that we need to understand as required by Step 1: 
 
 _Given an integer N and a divisor integer D, write a Python program to produce a [quotient](https://mathworld.wolfram.com/Quotient.html) q and a [remainder](https://mathworld.wolfram.com/Remainder.html) r such that N=q×D+r._
