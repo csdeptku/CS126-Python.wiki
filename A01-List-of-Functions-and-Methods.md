@@ -2,9 +2,13 @@ Below are the built-in functions and methods that are required from CS126 studen
 
 ## Built-in functions
 
-min, max, sum, len, int, str, float, round, bool, chr, ord, open, set, dict, list, tuple, input, print
+min, max, sum, len, int, str, float, round, bool, chr, ord, open, set, dict, list, tuple, input, print, sorted 
 
 
 ## String methods
 
 capitalize, count, title, find, rfind, isdigit islower, isupper, upper, lower, isspace, istitle, strip, replace, join, split
+
+## List methods
+
+append, clear, count, extend, index, insert, pop, remove, reverse, sort
