@@ -11,7 +11,39 @@ To think about numerical problems, we can use a simple recipe of four steps:
 4. Test your program with various inputs to ensure the required output **Y** is produced. 
 
 If we follow these steps correctly, we can surely improve our programming results. 
-The programmer should follow the steps in the given order. First, we start with understanding what is required from us. This helps to avoid so many mistakes that could arise from misunderstanding the required solution. Second, we will need to imagine a solution for the problem, often thinking there was no digital computer to solve the problem. How would we approach the problem as humans? We can also write down some sketches of the _design_ or write in plain natural language the steps we need to take to solve the problem. It often helps to take a few example inputs and workout the output on them. Third, once we have a clear plan for our solution, we can write it down in the Python programming language (or some other language of choice). This requires mastering basic elements and tools available in the language. At this point, when a programmer tries to solve problems using computers, we'd assume the programmer is comfortable with using various language tools. Finally, when we have our code, we need to check if it works. This is what we call the testing stage. There is a lot of science in testing, but we will need to go into those details at this point. We just need to make sure that there are no compile or runtime errors and that our program works with obvious input examples. 
+The programmer should follow the steps in the given order. First, we start with understanding what is required from us. This helps to avoid so many mistakes that could arise from misunderstanding the required solution. Second, we will need to imagine a solution for the problem, often thinking there was no digital computer to solve the problem. How would we approach the problem as humans? We can also write down some sketches of the _design_ or write in plain natural language the steps we need to solve. It often helps to take a few example inputs and workout the output on them. Third, once we have a clear plan for our solution, we can write it down in the Python programming language (or some other language of choice). This requires mastering basic elements and tools available in the language. At this point, when a programmer tries to solve problems using computers, we'd assume the programmer is comfortable with using various language tools. Finally, when we have our code, we need to check if it works. This is what we call the testing stage. There is a lot of science in testing, but we will need to go into those details at this point. We need to ensure that there are no compile or runtime errors and that our program works with obvious input examples. 
+
+## Sum of a list of numbers
+
+Python has a built-in function ``sum``, which receives a sequence value and produces the sum of all values in the sequence (given that the sequence is numeric). That is, given the sequence _X_, the computed sum is Σ_xᵢ_ for xᵢ∈ X. If we did not have such a function, we'd be given the problem of computing the sum of all elements in a numeric sequence using repetition. 
+
+Application of Step 1: We have a sequence of numbers ``X`` that start with index 0 and end with index ``len(X)``. We would like to know what their sum is according to the formula above. We know that the sequence has at least one element and is finite, and is provided by the user on the keyboard. We are required to print the sum of ``X``.
+
+Application of Step 2: How would we solve this problem with pencil and paper? Imagine having the numbers written horizontally on paper. We start by writing a zero somewhere on the paper to _memorize_ the sum. Then, we add the first number on the list to the current sum 0. Next, we check if there are more numbers to add. If so, we add the next number to the previous sum. We _repeat_ this process until there are no more values in the list. 
+Then, the last value of our sum is the sum of all elements in ``X``. 
+
+Application of Step 3: We now have to write the solution in Python.
+
+```python
+X = input().split()
+X = list(map(eval,X))
+s = 0 
+i = 0 
+n = len(X) 
+while i < n: 
+   s+= X[i] 
+   i+=1 
+print(s)
+```
+
+This program first takes the numbers in the form of a list from the keyboard. Next, it allocates three variables. ``s`` is used to accumulate the sum, ``i`` is used for iterating over the list ``X``, and ``n`` is the number of values in ``X``. Next, we set a while loop that only stops if ``i`` becomes equal to ``n``. In each iteration, we add the current list element to the sum and increment the iterator variable by one. 
+Once we're out of the loop, we will print the sum. 
+
+Application of Step 4: Once we're done with the Python program, we first check if it has no compile issues. Next, we run the program, provide some values to the list, and see the sum. Is the sum correct? If not, we will need to go back and check if we did not understand the problem correctly, or we had an issue with our design, or the Python program was not correct. Fix any issues, and then test again. 
+
+
+
+
 
 ## The long division problem
 
