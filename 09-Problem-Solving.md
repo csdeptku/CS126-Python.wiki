@@ -15,7 +15,7 @@ The programmer should follow the steps in the given order. First, we start with 
 
 ## Sum of a list of numbers
 
-Python has a built-in function ``sum``, which receives a sequence value and produces the sum of all values in the sequence (given that the sequence is numeric). That is, given the sequence _X_, the computed sum is Σ_xᵢ_ for xᵢ∈ X. If we did not have such a function, we'd be given the problem of computing the sum of all elements in a numeric sequence using repetition. 
+Python has a built-in function ``sum``, which receives a sequence value and produces the sum of all values in the sequence (given that the sequence is numeric). That is, given the sequence _X_, the computed sum is Σxᵢ for xᵢ∈ X. If we did not have such a function, we'd be given the problem of computing the sum of all elements in a numeric sequence using repetition. 
 
 Application of Step 1: We have a sequence of numbers ``X`` that start with index 0 and end with index ``len(X)``. We would like to know what their sum is according to the formula above. We know that the sequence has at least one element and is finite, and is provided by the user on the keyboard. We are required to print the sum of ``X``.
 
