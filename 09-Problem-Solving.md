@@ -42,15 +42,15 @@ Once we're out of the loop, we will print the sum.
 **Application of Step 4**: Once we're done with the Python program, we first check if it has no compile issues. Next, we run the program, provide some values to the list, and see the sum. Is the sum correct? If not, we will need to go back and check if we did not understand the problem correctly, or we had an issue with our design, or the Python program was not correct. Fix any issues, and then test again. 
 
 
-##Finding the maximum number
+## Finding the maximum number
 
 Given a list of numeric values _X_ from the user, we're asked to write a Python program to compute the maximum value in the list _X_.
 
-** Application of Step 1**: Like the summation problem, we should ask the user to enter the keyboard's values. We know that the values are numbers, and we assume the user does not enter anything but numbers. We're required to print the maximum value among those entered by the user. Also, we're restricted from solving the problem using loops. 
+**Application of Step 1**: Like the summation problem, we should ask the user to enter the keyboard's values. We know that the values are numbers, and we assume the user does not enter anything but numbers. We're required to print the maximum value among those entered by the user. Also, we're restricted from solving the problem using loops. 
 
-** Application of Step 2: If we were to solve the problem using pencil and paper, we start by assuming that the user's first number is the maximum. We need to memorize one single number in each iteration until the user finishes giving us numbers. The number that we memorize is the _current_ maximum. That is the maximum number we have seen so far. After receiving the first number, we check if the user wants to enter another number. If so, we compare the new number with the current maximum. We would replace the current maximum if the given number were greater. We continue this process until the user enters a sentinel value. Let's say the sentinel value is ``@``. That is, when the user enters ``@``, we will stop asking for more values. 
+**Application of Step 2**: If we were to solve the problem using pencil and paper, we start by assuming that the user's first number is the maximum. We need to memorize one single number in each iteration until the user finishes giving us numbers. The number that we memorize is the _current_ maximum. That is the maximum number we have seen so far. After receiving the first number, we check if the user wants to enter another number. If so, we compare the new number with the current maximum. We would replace the current maximum if the given number were greater. We continue this process until the user enters a sentinel value. Let's say the sentinel value is ``@``. That is, when the user enters ``@``, we will stop asking for more values. 
 
-** Application of Step 3: Here's the translation of our design into Python code. 
+**Application of Step 3**: Here's the translation of our design into Python code. 
 
 ```python
 value = input('Enter a value: ')
@@ -63,7 +63,7 @@ while value.find('@') == -1:
 print('Maximum is:',m)
 ```
 
-** Application of Step 4**: This program is intentionally flawed. There is no compile error, but the maximum computed by this program will not always be correct. As a testing exercise, try to figure out the problem and modify the code to produce the correct result. 
+**Application of Step 4**: This program is intentionally flawed. There is no compile error, but the maximum computed by this program will not always be correct. As a testing exercise, try to figure out the problem and modify the code to produce the correct result. 
 
 
 
