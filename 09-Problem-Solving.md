@@ -11,18 +11,18 @@ To think about numerical problems, we can use a simple recipe of four steps:
 4. Test your program with various inputs to ensure the required output **Y** is produced. 
 
 If we follow these steps correctly, we can surely improve our programming results. 
-The programmer should follow the steps in the given order. First, we start with understanding what is required from us. This helps to avoid so many mistakes that could arise from misunderstanding the required solution. Second, we will need to imagine a solution for the problem, often thinking there was no digital computer to solve the problem. How would we approach the problem as humans? We can also write down some sketches of the _design_ or write in plain natural language the steps we need to solve. It often helps to take a few example inputs and workout the output on them. Third, once we have a clear plan for our solution, we can write it down in the Python programming language (or some other language of choice). This requires mastering basic elements and tools available in the language. At this point, when a programmer tries to solve problems using computers, we'd assume the programmer is comfortable with using various language tools. Finally, when we have our code, we need to check if it works. This is what we call the testing stage. There is a lot of science in testing, but we will need to go into those details at this point. We need to ensure that there are no compile or runtime errors and that our program works with obvious input examples. 
+The programmer should follow the steps in the given order. First, we start with understanding what is required from us. This helps to avoid so many mistakes that could arise from misunderstanding the required solution. Second, we will need to imagine a solution for the problem, often thinking there was no digital computer to solve it. How would we approach the problem as humans? We can also write down some sketches of the _design_ or write in plain natural language the steps we need to solve. It often helps to take a few example inputs and workout the output on them. Third, once we have a clear plan for our solution, we can write it down in the Python programming language (or some other language of choice). This requires mastering basic elements and tools available in the language. At this point, when a programmer tries to solve problems using computers, we'd assume the programmer is comfortable with using various language tools. Finally, when we have our code, we need to check if it works. This is what we call the testing stage. There is a lot of science in testing, but we will need to go into those details at this point. We need to ensure no compile or runtime errors and that our program works with obvious input examples. 
 
 ## Sum of a list of numbers
 
 Python has a built-in function ``sum``, which receives a sequence value and produces the sum of all values in the sequence (given that the sequence is numeric). That is, given the sequence _X_, the computed sum is Σxᵢ for xᵢ∈ X. If we did not have such a function, we'd be given the problem of computing the sum of all elements in a numeric sequence using repetition. 
 
-Application of Step 1: We have a sequence of numbers ``X`` that start with index 0 and end with index ``len(X)``. We would like to know what their sum is according to the formula above. We know that the sequence has at least one element and is finite, and is provided by the user on the keyboard. We are required to print the sum of ``X``.
+**Application of Step 1**: We have a sequence of numbers ``X`` that start with index 0 and end with index ``len(X)``. We would like to know what their sum is according to the formula above. We know that the sequence has at least one element and is finite, and is provided by the user on the keyboard. We are required to print the sum of ``X``.
 
-Application of Step 2: How would we solve this problem with pencil and paper? Imagine having the numbers written horizontally on paper. We start by writing a zero somewhere on the paper to _memorize_ the sum. Then, we add the first number on the list to the current sum 0. Next, we check if there are more numbers to add. If so, we add the next number to the previous sum. We _repeat_ this process until there are no more values in the list. 
+**Application of Step 2**: How would we solve this problem with pencil and paper? Imagine having the numbers written horizontally on paper. We start by writing a zero somewhere on the paper to _memorize_ the sum. Then, we add the first number on the list to the current sum 0. Next, we check if there are more numbers to add. If so, we add the next number to the previous sum. We _repeat_ this process until there are no more values in the list. 
 Then, the last value of our sum is the sum of all elements in ``X``. 
 
-Application of Step 3: We now have to write the solution in Python.
+**Application of Step 3**: We now have to write the solution in Python.
 
 ```python
 X = input().split()
@@ -39,22 +39,44 @@ print(s)
 This program first takes the numbers in the form of a list from the keyboard. Next, it allocates three variables. ``s`` is used to accumulate the sum, ``i`` is used for iterating over the list ``X``, and ``n`` is the number of values in ``X``. Next, we set a while loop that only stops if ``i`` becomes equal to ``n``. In each iteration, we add the current list element to the sum and increment the iterator variable by one. 
 Once we're out of the loop, we will print the sum. 
 
-Application of Step 4: Once we're done with the Python program, we first check if it has no compile issues. Next, we run the program, provide some values to the list, and see the sum. Is the sum correct? If not, we will need to go back and check if we did not understand the problem correctly, or we had an issue with our design, or the Python program was not correct. Fix any issues, and then test again. 
+**Application of Step 4**: Once we're done with the Python program, we first check if it has no compile issues. Next, we run the program, provide some values to the list, and see the sum. Is the sum correct? If not, we will need to go back and check if we did not understand the problem correctly, or we had an issue with our design, or the Python program was not correct. Fix any issues, and then test again. 
 
 
+##Finding the maximum number
+
+Given a list of numeric values _X_ from the user, we're asked to write a Python program to compute the maximum value in the list _X_.
+
+** Application of Step 1**: Like the summation problem, we should ask the user to enter the keyboard's values. We know that the values are numbers, and we assume the user does not enter anything but numbers. We're required to print the maximum value among those entered by the user. Also, we're restricted from solving the problem using loops. 
+
+** Application of Step 2: If we were to solve the problem using pencil and paper, we start by assuming that the user's first number is the maximum. We need to memorize one single number in each iteration until the user finishes giving us numbers. The number that we memorize is the _current_ maximum. That is the maximum number we have seen so far. After receiving the first number, we check if the user wants to enter another number. If so, we compare the new number with the current maximum. We would replace the current maximum if the given number were greater. We continue this process until the user enters a sentinel value. Let's say the sentinel value is ``@``. That is, when the user enters ``@``, we will stop asking for more values. 
+
+** Application of Step 3: Here's the translation of our design into Python code. 
+
+```python
+value = input('Enter a value: ')
+m = value
+while value.find('@') == -1:
+   if value > m:
+      m = value
+   value = input('Enter a value: ')
+
+print('Maximum is:',m)
+```
+
+** Application of Step 4**: This program is intentionally flawed. There is no compile error, but the maximum computed by this program will not always be correct. As a testing exercise, try to figure out the problem and modify the code to produce the correct result. 
 
 
 
 ## The long division problem
 
-We can go through the four steps using a simple example of writing a program to divide x by y. Note that, for simplicity, we will make assumptions, and the program we will write is by no means complete. 
+We are asked to write a program that divides x by y and computes the quotient and the remainder. Note that, for simplicity, we will make assumptions, and the program we will write is by no means complete. 
 Here's the description of the problem that we need to understand as required by Step 1: 
 
 _Given an integer N and a divisor integer D, write a Python program to produce a [quotient](https://mathworld.wolfram.com/Quotient.html) q and a [remainder](https://mathworld.wolfram.com/Remainder.html) r such that N=q×D+r._
 
-Application of Step 1: The available inputs are two integers, _N_, and _D_. The required outputs are two integers, _q_, and _r_. The problem is to divide _N_ by _D_ to produce _q_ and _r_. 
+**Application of Step 1**: The available inputs are two integers, _N_ and _D_. The required outputs are two integers, _q_, and _r_. The problem is to divide _N_ by _D_ to produce _q_ and _r_. 
 
-Application of Step 2: How should we think about solving this problem? Should we start by coding some Python? No! We will need to think about what sort of memory we need, what decisions we should make, and what needs to be repeated to solve it. The best way to design a solution is to imagine that we do not have access to any computers. How could we do this using paper and pencil? 
+**Application of Step 2**: How should we think about solving this problem? Should we start by coding some Python? No! We will need to think about what sort of memory we need, what decisions we should make, and what needs to be repeated to solve it. The best way to design a solution is to imagine that we do not have access to any computers. How could we do this using paper and pencil? 
 
 First, we need to hold the two input numbers in memory so the computer does not forget them. For this, we will need two simple variables. Second, we need to check (decision making) if _D_ is zero. In that case, we cannot compute _q_ or _r_. Next, we would like to see if _N_ == _D_. In this case, _q = 1_ and _r = 0_. After that, we need to know if _N_ < _D_. In this case, whatever the value of _D_, _r = N_ and _q = 0_. We're now left with the case that _N > D_.  **Assume** that both _N_ and _D_ are nonnegative. How should we find _q_ and _r_? Here, we need to find the number _q_ such that _q+1 > N_. This is a perfect repetition problem. We need to start with some initial value _i_ and increment _i_ until _i_ is no longer less than _N_. At this point, we have found both _q_ and _r_. 
 
@@ -63,7 +85,7 @@ Imagine you are given _N=17_ and _D=3_. Start with _i = 1_. We know that _i×D <
 
 Now that we have a design for our solution, we can start coding it. 
 
-Application of Step 3: To translate the design above into Python code, we will search for the language tools we have at our disposal and construct it. 
+**Application of Step 3**: To translate the design above into Python code, we will search for the language tools we have at our disposal and construct it. 
 
 ```python
 def divider(N,D):
@@ -85,5 +107,5 @@ def divider(N,D):
 The first few lines in the program above are responsible for the cases that we discussed earlier. One noticeable language feature is the exception that we have used using the ``raise`` statement. This exception stops the program execution and displays the error message that we have specified in the string 'Divison by zero!' so we tell the user that we cannot continue because the given input is invalid. 
 The core of the solution is in the ``while`` loop that we have introduced. This ``while`` loop iterates to find the quotation as we have defined in our solution design. Based on the quotation, we compute the remainder, and then we can return the results. 
 
-Application of Step 4: Now that we have a program, we must first check if there are no syntax errors. If none, we will provide various values for _N_ and _D_ and execute the function to see if it produces the desired outcome. This way of testing is called unit testing, where we test a unit of our program. It's not proof that our program works with all values for _N_ and _D_, but as we do more testing, we would gain more confidence that our program works correctly or find cases where our program fails to produce the right results. In those cases, we will need to revise our design and code to fix the problems we face and redo the testing. 
+**Application of Step 4**: Now that we have a program, we must first check if there are no syntax errors. If none, we will provide various values for _N_ and _D_ and execute the function to see if it produces the desired outcome. This way of testing is called unit testing, where we test a unit of our program. It's not proof that our program works with all values for _N_ and _D_, but as we do more testing, we would gain more confidence that our program works correctly or find cases where our program fails to produce the right results. In those cases, we will need to revise our design and code to fix the problems we face and redo the testing. 
 
