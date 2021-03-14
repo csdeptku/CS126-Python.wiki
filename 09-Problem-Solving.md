@@ -93,6 +93,7 @@ print(p)
 
 In this code, the variable negative is a Boolean variable set to False, assuming k >=0. But, we will check and see if k < 0 and, in that case, set it to True. Then, we will negate k to make it positive. Next, we will execute the loop downward, starting with k down until k is 1, each time decrementing k by 1. In each iteration, we will also do ``p*=n``. The value of ``p`` is initially 1, and it will remain 1 if k was zero (see the condition of the while loop). Finally, if negative is true, we will need to take the inverse of ``p``, and we are done. 
 
+**Application of Step 4**: As usual, we will try our program with several values of n and k and see if it works. If not, we will go back and check our understanding of the problem, the validity of our design, and our code's correctness. 
 
 ## The long division problem
 
