@@ -63,8 +63,35 @@ while value.find('@') == -1:
 print('Maximum is:',m)
 ```
 
-**Application of Step 4**: This program is intentionally flawed. There is no compile error, but the maximum computed by this program will not always be correct. As a testing exercise, try to figure out the problem and modify the code to produce the correct result. 
+**Application of Step 4**: This program is intentionally flawed. There is no compile error, but the maximum computed by this program will not always be correct. As a testing exercise, try to figure out the problem and modify it to produce the correct result. 
 
+## The power problem 
+
+Suppose that we're given two integers _n_ and _k_, and we are asked to write a program to compute nᵏ.  
+
+**Application of Step 1**: The problem is straight-forward. We need to receive two integers from the user and compute and print nᵏ. The problem does not mention writing a function or creating a file, nor does it say anything about the way to receive the two integers. So, we will make our own assumptions. 
+
+**Application of Step 2**: First, we will need to receive _n_ and _k_ from the user on the keyboard. Next, we need to check if the _k_ < 0. In this case, the result would be 1/nᵐ, where m = -k. However, we will compute nᵏ, assuming k >=0. If k is 0, then we need to print 1. If n is 0, we need to print 0.  We're now left with the case when neither n nor k is zeros. In this case, we need to multiple n with itself k times, which clearly needs a loop. 
+
+**Application of Step 3**: We now have a plan to write our Python code. We need the two variables _n_ and _k_, and we need a variable to check if _k_ < 0 and remember that, and we need a variable that remembers the result of the multiplication. 
+
+```python
+n = int(input('n: '))
+k = int(input('k: '))
+p = 1
+negative = False
+if k < 0: 
+    negative = True
+    k = -k 
+while k >= 1:
+    p*=n
+    k-=1
+if negative:
+    p = 1/p
+print(p) 
+```
+
+In this code, the variable negative is a Boolean variable set to False, assuming k >=0. But, we will check and see if k < 0 and, in that case, set it to True. Then, we will negate k to make it positive. Next, we will execute the loop downward, starting with k down until k is 1, each time decrementing k by 1. In each iteration, we will also do ``p*=n``. The value of ``p`` is initially 1, and it will remain 1 if k was zero (see the condition of the while loop). Finally, if negative is true, we will need to take the inverse of ``p``, and we are done. 
 
 
 ## The long division problem
