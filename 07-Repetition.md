@@ -123,7 +123,32 @@ As an exercise, modify the program above to only give the user 5 attempts to gue
 ## For-loop 
 
 Similar to the while loop, we can write a repetition using a for-loop, which works well with sequences. There are two ways of using a for-loop with sequences. One way is to loop through the elements of a sequence by making a copy of an element in each iteration. The other way is to use an index to loop through the elements of a sequence, similar to an index-based while-loop. 
-For example, consider a loop that goes through the elements of a list of strings to convert each element to a numeric object. We could do (this)[https://github.com/csdeptku/CS126-Python/wiki/05-Lists-&-Tuples] using the map function or we could do it using a for-loop.  
+The ``range`` function can be used to produce a sequence that for-loop iterates through. One can write a simple for-loop to print all positive integers up to 100 using the ``range`` function.
+
+```python
+for i in range(1,101):
+   print(i)
+```
+
+This loop exactly does that. Note that the range function always produces a sequence of integers starting with the first parameter and ending with the integer before the last parameter. The range function can also be used with a third parameter to designate a step size in producing the integer sequence. If we wanted to modify the code above to only write the positive odd integers up to 100, we can use the third parameter to direct the ``range`` function to only produce odd integers. 
+
+```python
+for i in range(1,101,2):
+   print(i)
+```
+
+Here, the third parameter is the step size. That is, we're telling ``range`` to start a sequence with 1 and add 2 to the next number until reaching 100. That is the sequence ``1, 3, 5, 7, ..., 99``. 
+
+We can also loop through the elements of a list using the for-loop. In this case, we do not need the range function anymore. 
+
+```python
+x = input().split()
+for x in L:
+   print(x)
+```
+This code receives a list of elements from the user and then uses the for-loop to checkout each element in ``x`` in the order given by the user and print them on the screen. The for-loop _iterates_ _n_ times where ``n = len(L)``. 
+
+As a more advanced example, consider a loop that goes through the elements of a list of strings to convert each element to a numeric object. We could do (this)[https://github.com/csdeptku/CS126-Python/wiki/05-Lists-&-Tuples] using the map function or we could do it using a for-loop.  
 
 ```python
 L = input('Enter a list of numbers:').split()
