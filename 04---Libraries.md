@@ -35,3 +35,21 @@ print(math.tau)
 print(math.inf)
 print(math.nan) 
 ```
+
+Sometimes we wish to import a specific function from a library. We can do this by using the ``from`` keyword. 
+
+```python
+from math import pi 
+print(pi)
+```
+
+In this program, we imported the name ``pi`` from the ``math`` library. We can use ``pi`` directly since we used the ``from`` keyword. This can work with any library name.
+
+In other cases, we would like to import a library that has a long name. We can _rename_ the library and use a shorter name throughout our program.
+
+```python
+import statistics as stats
+print(stats.mean([1,2,3,4,5,6,7,8,9])
+```
+
+In this program, we're using the statistics library, which has several statistical functions. We can rename it to something shorter using the ``as`` keyword. Then, use the new name to refer to the functions defined in the library as we did in our sample program above. 
