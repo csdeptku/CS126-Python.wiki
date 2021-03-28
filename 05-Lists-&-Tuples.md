@@ -3,7 +3,8 @@
 Data is often in the form of a sequence, which is a collection of _things_ that are in a particular order. In Python, data can be in the form of a string, which is a sequence of characters. Data can be also in the form of a **list**, which is a sequence of **data objects**. Each _element_ in a list can be of _any_ type. The syntax for creating a list is quite simple. You can create an empty list or a list with several elements in it.  
 
 ```python
-L = [] 
+L = [] #Empty list
+M = list() #Empty list
 L = [2,4,6,8] 
 L = ['a','b','c','d']
 L = ['C,'S',1,2,6] 
@@ -54,6 +55,7 @@ print(max(L), min(L), L.count(1), L.index(2))
 Similar to lists, a tuple is a sequence of any objects. Tuples are different from lists in that they are _immutable_. That is, once we define a tuple, we cannot add to it or remove anything from it. 
 
 ```python
+t = tuple() #Empty tuple 
 t = (1,2,3,4)
 print(len(t))
 print(sum(t)) 
