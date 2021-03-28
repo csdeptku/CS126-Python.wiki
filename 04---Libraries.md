@@ -36,6 +36,8 @@ print(math.inf)
 print(math.nan) 
 ```
 
+## Other ways to use libraries
+
 Sometimes we wish to import a specific function from a library. We can do this by using the ``from`` keyword. 
 
 ```python
