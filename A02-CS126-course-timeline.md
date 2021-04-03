@@ -1,8 +1,8 @@
 ## Introduction
 
-This page is an ideal course timeline for CS126 (Programming I). It can be used by other courses only if they are teaching programming to students with no practical prior programming experience. It assumes that students are not CS majors and require more time to absorb the material. Further, students are expected to take scientific computing courses after finishing CS126. They are not expected to take an application programming path. 
+This page is a suggested course timeline for CS126 (Programming I). It can be used by other courses only if they are teaching programming to students with no practical prior programming experience. It assumes that students are not CS majors and require more time to absorb the material. Further, students are expected to take scientific computing courses after finishing CS126. They are not expected to take an application programming path. 
 
-## Ideal Timeline 
+## Suggested Timeline 
 
 | Course Topic      | Week |
 | ----------- | ----------- |
