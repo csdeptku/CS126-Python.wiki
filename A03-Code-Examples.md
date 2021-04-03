@@ -1,0 +1,3 @@
+## Code Examples
+
+A successful student should be comfortable writing programs similar to the ones provided in the [code repository](https://github.com/csdeptku/CS126-Python/tree/main/code-samples). You should be able to run them, modify them, and test them. If you have difficulty understanding these examples, you should go back to the basics and make sure to understand them and try to go through the examples again. 
