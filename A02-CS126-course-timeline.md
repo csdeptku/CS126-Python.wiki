@@ -34,4 +34,4 @@ This page is a suggested course timeline for CS126 (Programming I). It can be us
 | [Steps](https://github.com/csdeptku/CS126-Python/wiki/09-Problem-Solving#how-should-we-think-about-numerical-problems) to solve a problem, ``break`` and ``continue``, more problem-solving examples, for-loops, comparison with while-loops, simple numerical problem-solving (prime test, long-division, etc.) | 5 | 
 | **Midterm 2** (08 September 2021 18:30--20:30) |
 | Defining [functions](https://github.com/csdeptku/CS126-Python/wiki/08-Functions), introduction to [data processing](https://github.com/csdeptku/CS126-Python/wiki/10-Processing-Data) with files, file opening, reading, writing, closing, comma-separated values, [Sets & dictionaries](https://github.com/csdeptku/CS126-Python/wiki/11-Sets-and-Dictionaries), problem-solving with files | 6 |
-| **Final** (21 September 2021 18:30--20:30) | 7 |
+| **Final** (21 September 2021 11:00--13:00) | 7 |
