@@ -65,6 +65,10 @@ y = 5
 y = y+x
 ```
 
+To run this program, we should write it in a Python editor (such as [IDLE](https://docs.python.org/3/library/idle.html)), save the file, and click on Run. 
+
+![Sequence of execution](https://github.com/csdeptku/CS126-Python/blob/main/images/sequence.png)
+
 Note that you can have two types of **errors** in your Python programs. An error is a mistake from the programmer in violating a rule. A syntax error is when you make a mistake in the way you write the program. For example, 
 
 ```python
