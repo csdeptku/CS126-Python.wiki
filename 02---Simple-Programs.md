@@ -4,10 +4,24 @@ I/O refers to input and output. Programs generally receive input and produce out
 
 ```python
 x = float(input())
-y = float(input())
+y = input()
+y = float(y)
 ```
 
-This program uses the ``input()`` function and immediately gives the value of the ``input()`` function to the ``float()`` function. This is to convert the type of the value (which is ``string``) to ``float``. Next, we will do the operation and print the results: 
+This program uses the ``input()`` function and immediately gives the value of the ``input()`` function to the ``float()`` function. This is to convert the type of the value (which is ``string``) to ``float``. 
+Note that ``x`` and ``y`` are both variables that receive their input from the keyboard and the type of input is converted to ``float``. There is no difference between ``y = float(input())`` and ``y = input()`` followed by ``y = input(y)``. The ``input`` function always produced a string value that the user enters on the keyboard. The ``float`` function converts a value of type string to a value of type float. To see the difference between a float and a string, try these lines on the Python shell: 
+
+```python
+x = input()
+type(x) 
+x = float(x)
+type(x) 
+```
+
+You will see that after executing the second line ``type(x)``, the Python shell says ``<class 'str'>``, and after executing the fourth line, the Python shell says ``<class 'float'>``. Also, note that after executing the first line ``x = input()``, you are required to enter something on the keyboard. Try to enter something that is not a number and see what will happens after executing the third line. 
+
+Next, we will do the operation and print the results: 
+
 ```python
 print(x/y)
 ```
