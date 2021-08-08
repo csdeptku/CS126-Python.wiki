@@ -1,3 +1,4 @@
+
 A string is a _sequence of characters_. A character could be an English letter, a digit, or a symbol. Emojis, characters of languages other than the English language are all characters. The collection of all possible characters is in the [ASCII](https://ascii.cl/) standard. In Python we can construct a **string literal**, that is, a value of type string. Thus, we can also store strings in variables similar to the numeric types. However, strings are different than numeric types. First, strings consist of a collection of characters. Numeric values can be constructed only from digits and the decimal point. Operations of strings are also different. Some operators that work for numeric types also work for strings but have different meanings. 
 
 To define a string literal, we should use a single or a double quotation mark: 
@@ -9,7 +10,42 @@ t = "This is also a string"
 
 Note that a string starts with a quotation mark and ends with it. Each character in a string has an index and indexes start with 0 and end with the _N_-1, where _N_ is the number of characters in the string.
 
-We can apply functions and methods on strings. For example, we can check how many characters are in a string and print it for the user: 
+## String Indexing
+
+Strings are values and could be stored in any variable. One can work with parts of a string by using indexing: the string ``"Kuwait"`` has the following indexes: 0, 1, 2, 3, 4, 5 and -1, -2, -3, -4, -5, -6. For example, ``"Kuwait"[-1]`` evaluates to the string ``"t"``. One can get more than one character of a string by defining a range: ``"Kuwait"[:2]`` which evaluates to ``"Ku"``.
+
+<table>
+<tr>
+    <td>-6</td>
+    <td>-5</td>
+    <td>-4</td>
+    <td>-3</td>
+    <td>-2</td>
+    <td>-1</td>
+  </tr>
+  <tr>
+    <td>K</td>
+    <td>u</td>
+    <td>w</td>
+    <td>a</td>
+    <td>i</td>
+    <td>t</td>
+  </tr>
+  <tr>
+    <td>0</td>
+    <td>1</td>
+    <td>2</td>
+    <td>3</td>
+    <td>4</td>
+    <td>5</td>
+  </tr>
+</table>
+
+
+
+## String Functions and Methods
+
+We can apply functions and methods to strings. For example, we can check how many characters are in a string and print it for the user: 
 
 ```python
 x = input("Enter your name: ")
@@ -85,3 +121,26 @@ s = str(x)
 print(s[0]) 
 ```
 
+## Python Strings and Input
+
+To receive input from the user, programmers can use the ``input()`` function, for example, ``s = input()``, which will cause the program to wait for something to be provided by the user using the keyboard. As soon as the user hits on enter, the program collects all the characters that the user entered on the keyboard and stores them as a **string** in the variable ``s`` (or whatever variable you want to have). 
+
+## Converting input to useful types
+
+When receiving an input ``x = input()``, the value stored in ``x`` is always a string. If the user enters a number on the keyboard, the number will also be stored as a string. For example, say the user wants to run the following program:
+
+```Python
+x = input()
+y = input()
+z = x + y  
+```
+When prompted for ``x`` and ``y``, the user enters ``10`` and ``20``. What would be the result in ``z``? We expect the result to be ``30`` but the result will be ``1020``. This is because ``+`` on a string does NOT add the two strings together but _concatenates_ the two strings; that is, it puts them together in a single string. If we want to add two numbers that we received from the user on the keyboard, we need to _convert_ the two strings _containing_ user numbers to numeric types: 
+
+```Python
+x = input()
+y = input()
+x = float(x) #or int(x)
+y = float(y) #or int(y)
+z = x + y  
+```
+When running this program, if the user enters ``10`` and ``20`` for ``x`` and ``y``, the result in ``z`` will be ``30``. This is because the function ``int``, when applied to a string containing only numbers, generates a value of type integer. Similarly, ``float`` generates a value of type ``float``. 
