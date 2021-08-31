@@ -12,3 +12,7 @@ capitalize, count, title, find, rfind, isdigit islower, isupper, upper, lower, i
 ## List methods
 
 append, clear, count, extend, index, insert, pop, remove, reverse, sort
+
+## Libraries
+
+math, statistics, random, operator, csv
