@@ -57,7 +57,6 @@ value = input('Enter a value: ')
 from math import inf
 m = -inf
 while value.find('@') == -1:
-   value = eval(value)
    if value > m:
       m = value
    value = input('Enter a value: ')
