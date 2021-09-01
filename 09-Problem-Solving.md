@@ -56,6 +56,7 @@ Given a list of numeric values _X_ from the user, we're asked to write a Python 
 value = input('Enter a value: ')
 m = value
 while value.find('@') == -1:
+   value = eval(value)
    if value > m:
       m = value
    value = input('Enter a value: ')
