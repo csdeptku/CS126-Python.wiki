@@ -7,7 +7,7 @@ abs, type, pow, min, max, sum, len, int, str, float, round, bool, chr, ord, open
 
 ## String methods
 
-capitalize, count, title, find, rfind, isdigit islower, isupper, upper, lower, isspace, istitle, strip, replace, join, split
+capitalize, count, title, find, rfind, isdigit, islower, isupper, upper, lower, isspace, istitle, strip, replace, join, split
 
 ## List methods
 
