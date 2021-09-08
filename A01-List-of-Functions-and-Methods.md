@@ -1,8 +1,8 @@
-Below are the built-in functions and methods that are required from CS126 students to know about by the end of the semester: 
+Below are the built-in functions and methods that are required from CS126 students to know about by the end of the semester. The function names that are in _italic_ font do not return a useful value. 
 
 ## Built-in functions
 
-abs, type, pow, min, max, sum, len, int, str, float, round, bool, chr, ord, open, set, dict, list, tuple, input, print, sorted 
+abs, type, pow, min, max, sum, len, int, str, float, round, bool, chr, ord, open, set, dict, list, tuple, input, _print_, sorted 
 
 
 ## String methods
@@ -11,7 +11,7 @@ capitalize, count, title, find, rfind, isdigit islower, isupper, upper, lower, i
 
 ## List methods
 
-append, clear, count, extend, index, insert, pop, remove, reverse, sort
+count, index, insert, pop, _remove_, _reverse_, _sort_, _append_, _clear_, _extend_
 
 ## Libraries
 
