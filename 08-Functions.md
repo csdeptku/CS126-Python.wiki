@@ -34,9 +34,21 @@ def f():
 
 ``f`` is only used to print a message when needed. This is useful to only call ``f`` to produce the message instead of repeating the message throughout the program. When we need to change the message, we only have to change the _body_ of the function ``f`` to include the updated message. 
 
+## Rules for defining functions
+
+These rules are true (except for some details that may not be important at the moment) when defining functions:
+1. You can define any number of functions in a program.
+2. A function has a name and can have any number of parameters.
+3. Function names follow the rules of variable names.
+4. A function may or may not return a value. 
+5. Function body is not executed until the function is called.
+6. The values of function call arguments are copied to function parameters with numeric and string types.
+7. When a function call argument is a list, a pointer to the list is copied to function parameters. Changing the list inside the function changes the list in the caller. 
+
+
 ## A function to split a string
 
-We're required to write a function that receives a string ``S`` and a separator string ``sep`` and returns a list by splitting ``S`` according to the separator ``sep``. For example, given ``"hello-world"`` as ``S`` and ``"-"`` as ``sep``, the function returns ``['hello','world']``. This function works similar to the ``split`` method for strings. 
+We're required to write a function that receives a string ``S`` and a separator string ``sep`` and returns a list by splitting ``S`` according to the separator ``sep``. For example, given ``"hello-world"`` as ``S`` and ``"-"`` as ``sep``, the function returns ``['hello','world']``. This function works similarly to the ``split`` method for strings. 
 
 To solve this problem, after understanding it, we must design a solution for it. Our design is realized in the following steps. 
 Assume ``L`` is an empty list and ``T`` is an empty string. 
