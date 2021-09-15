@@ -31,6 +31,7 @@ print(s/n)
 
 We change the program a little bit to compute the average directly. Instead of storing all the data in a variable, we only read each row, add the current grade to a sum variable and count the number of records we're reading. Finally, we compute and print the result of ``s/n``, which exactly gives us the average of all grades. 
 
+
 ## Using eval and list comprehension 
 
 Another way to read a CSV file that only contains numbers is to use the ``eval`` function.
@@ -42,6 +43,17 @@ data = [eval(x) for x in f]
 ```
 Assuming the file students.csv only has only numbers separated by a comma in each line, one can _evaluate_ each line to a tuple using the ``eval`` function. In the code above, notice that we're also using a special Python statement called _list comprehension_. A list comprehension is a handy way of constructing a list without the use of append or extend. That is, inside the list brackets, we will specify each element of the list and specify which sequence is used to construct the list. For example, when we have ``L = [x for x in file]``, assuming ``file`` points to a file that has multiple lines ready to be read, the for loop goes through each line of the file and names it ``x``. In each iteration, ``x`` is stored as an element of the list ``L``. We could modify ``x`` such as the one in the code above. In this case, ``[eval(x) for x in f]`` also applies the ``eval`` function to each element. 
 
+## with keyword
+
+We can also use the ``with`` keyword to help us in opening a file: 
+```python
+data = [] 
+with open('students.csv','r') as f:
+    for line in f:
+        data.append(eval(line))
+f.close()
+```
+
 ## How can we write to a file?
 
 It's simple. We can either use the ``csv`` library or directly write a line to a file. Suppose that we have a list of numbers that we would like to write to a file. 
@@ -50,6 +62,7 @@ It's simple. We can either use the ``csv`` library or directly write a line to a
 f=open('numbers.csv','w')
 for num in L: 
    print(num, file=f)
+f.close()
 ```
 
 Here, we should first open the file for writing using ``'w'``. Then, we will loop through the list and use the ``print`` function with the optional parameter ``file`` to write a ``num`` to ``f`` in each iteration. 
@@ -62,6 +75,7 @@ f=open('numbers.csv','w')
 writer = csv.writer(f)
 for record in L: 
    writer.writerow(record)
+f.close()
 ```
 The ``csv`` library helps in organizing the file as a comma-separated format file. If each ``record`` is a sequence, then ``csv`` writes the sequence separated by commas on a line. 
 
