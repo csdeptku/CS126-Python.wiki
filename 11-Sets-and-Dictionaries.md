@@ -21,10 +21,18 @@ Standard set operations are available for Python sets. One can [intersect](https
 A = T & S #T.intersection(S)
 B = T | S #T.union(S)
 C = T - S #T.difference(S)
+D = T ^ S #T.symmetric_difference(S)
 ```
 
-Each of the three basic set operations can either be done using an operator (``&``, ``|``, ``-``) or using a corresponding set method. 
+Here is the description of these operations:
+* ``T & S`` gives the values that are in both ``T`` and ``S``. 
+* ``T | S`` gives the values that are either in ``T`` or ``S``. 
+* ``T - S`` gives the values that are in ``T`` but not in ``S``. 
+* ``T ^ S`` gives the values that are either in ``T`` or ``S`` but not in both (exclusive or). 
+
+Each of the three basic set operations can either be done using an operator (``&``, ``|``, ``-``, ``^``) or using a corresponding set method. 
 Try the operations above and see the elements that are stored in ``A``, ``B``, and ``C``. 
+
 
 ## Dictionaries
 
