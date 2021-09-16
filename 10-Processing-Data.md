@@ -3,6 +3,18 @@ Here, we will learn about a basic file structure called the Comma Separated Form
 
 The CSV file format is simple. Each line has values that are separated by commas. Each value represents a column and each line represents a column. Thus, we can have a simple matrix structure in a CSV file. Python has a nice way of reading a CSV file by using the CSV library. Whenever we need to load data from a file into memory, we need to tell the computer to _open_ the file for reading. Then, we will tell the CSV library to prepare for reading from the opened file by creating a reader object. Once we do that, we can loop through the reader object to reach each row from the CSV file and store it into a list we call ``data``. Each row itself is stored as a list. Thus, we can think of the ``data`` list as a list of lists. That is, each element of the list ``data`` is itself a list that captures a row from the file we loaded into the memory. 
 
+## Reading one line of a file
+
+```python
+f = open('data.csv','r')
+line = f.readline() 
+f.close()
+```
+
+This simple program opens a file called ``data.csv``. The method ``readline()`` can read one single line from a file as a _string_ value and return it. Therefore, the variable ``line`` has a string value, which is the first line of data in the file ``data.csv``. We could print this line, split it into a list (if it contains multiple items), or convert it to a numeric value (if the line only has a number). In the remaining of this section, we will dive deeper into reading and writing files.  
+
+## Reading CSV files
+
 Suppose that the file we want to read is called ``students.csv`` and is stored in the folder in which we will store our program. 
 
 ```python
