@@ -13,6 +13,10 @@ capitalize, count, title, find, rfind, isdigit, islower, isupper, upper, lower, 
 
 count, index, insert, pop, _remove_, _reverse_, _sort_, _append_, _clear_, _extend_
 
+## File methods 
+
+readline, readlines, close, csv.reader, csv.writer, csv.writwrow 
+
 ## Libraries
 
 math, statistics, random, operator, csv
