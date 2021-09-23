@@ -1,4 +1,9 @@
-Check out the Python notes for CS126: 
+## The Python Programming Open book 
+
+This Python programming open book is authored and maintained by [Hussain Almohri](https://almohri.io) and is available free to anyone who wants to use the book. Please cite your references to this book. 
+
+## Index 
+
 * [Fundamentals](https://github.com/csdeptku/CS126-Python/wiki/01---Programming-Fundamentals) 
 * [Simple Programs](https://github.com/csdeptku/CS126-Python/wiki/02---Simple-Programs)
 * [Working with Strings](https://github.com/csdeptku/CS126-Python/wiki/03---Working-with-Python-Strings)
