@@ -47,11 +47,13 @@ print(pi)
 
 In this program, we imported the name ``pi`` from the ``math`` library. We can use ``pi`` directly since we used the ``from`` keyword. This can work with any library name.
 
-In other cases, we would like to import a library that has a long name. We can _rename_ the library and use a shorter name throughout our program.
+We could also import _all_ the names in a library: 
 
 ```python
-import statistics as stats
-print(stats.mean([1,2,3,4,5,6,7,8,9])
+from math import *
+print(pi)
+print(e) 
+print(factorial(4))
 ```
 
-In this program, we're using the statistics library, which has several statistical functions. We can rename it to something shorter using the ``as`` keyword. Then, use the new name to refer to the functions defined in the library as we did in our sample program above. 
+Using ``*`` we are telling the compiler to use all the names in the library directly without using the name of the library as we did earlier.
