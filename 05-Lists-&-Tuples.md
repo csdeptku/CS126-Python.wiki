@@ -67,3 +67,17 @@ print(t.index(2))
 A tuple can be defined using parentheses, separating each object with a comma. However, parentheses are optional, we can just use commas. 
 Standard concatenation and repetition operators do work with tuples, similar to lists and strings. However, methods such as ``append`` or ``remove`` are not defined for tuples. 
 
+
+## The operator library
+
+There are cases where we need to use arithmetic operators as functions. We can do this by using the operator library. Suppose we want to add the elements of two lists L and M using the map function. This is possible using the addition operator imported from the operator library. 
+
+```python
+from operator import add
+L = list(map(eval,input().split()))
+M = list(map(eval,input().split()))
+
+N = list(map(add,L,M)) 
+```
+
+In the program above, ``N`` contains the element-wise addition of two lists ``L`` and ``M``. Note that here the map function receives three arguments: the function, the first list and the second list. The first list is used as the first argument of the function and the second list is used as the second argument of the function. 
