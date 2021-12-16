@@ -138,3 +138,42 @@ The core of the solution is in the ``while`` loop that we have introduced. This 
 
 **Application of Step 4**: Now that we have a program, we must first check if there are no syntax errors. If none, we will provide various values for _N_ and _D_ and execute the function to see if it produces the desired outcome. This way of testing is called unit testing, where we test a unit of our program. It's not proof that our program works with all values for _N_ and _D_, but as we do more testing, we would gain more confidence that our program works correctly or find cases where our program fails to produce the right results. In those cases, we will need to revise our design and code to fix the problems we face and redo the testing. 
 
+
+## Converting a decimal number to a binary number
+
+Sometimes programmers need to know the representation of a decimal number as a binary string. For example, we know that the decimal number 1 is represented as 0000 0001. Also, the decimal number 26 is represented as 0001 1010. 
+
+**Problem:** Given an integer value _n_ in decimal format, write a Python program to produce a string _s_ that represents n in binary. 
+
+**Step 1:** Notice that we are required to receive a number _n_ and produce the binary string that is equal to _n_. This requires us to know that binary strings have a special meaning. A binary string such as 0011 can be seen as 
+0&#xd7;2<sup>3</sup>+0&#xd7;2<sup>2</sup>+1&#xd7;2<sup>1</sup>+1&#xd7;2<sup>0</sup>.
+
+**Step 2:** Solving this problem requires that we write the number _n_ in terms of powers of 2 since binary representations are powers of 2 as we saw in the previous step. Let's take n = 26. In this case, what will be the biggest power of 2 that is less than 26? 2<sup>5</sup> = 32 so it should be 2<sup>4</sup> = 16. The next one is 2<sup>3</sup> = 8. If 16 + 8 < 26, then we also add 8. But we know that 16 + 8 = 24, so we're short only 1 from 25. Thus, we have 26 = 16 + 8 + 1, which can be written in binary as: 11010. This solution requires us to write a loop that keeps finding powers of 2 less than n that in total do not exceed n. 
+
+**Step 3:** We're now ready to translate the solution above into code. We need two while loops here. One is to find the power of 2 below or equal n. We will have a variable ``v`` to hold that number. The next while loop will produce the binary bits as we proceed. Note that the second while loop decreases ``n`` with ``v``, divides ``v`` by 2 to find the next power of 2, and adds ones when ``n`` is still bigger than or equal to ``v``. 
+
+```python
+#This code is based on a code from book by Sedgewick et al. 
+#Assume n >=0 and n is integer.
+n = int(input())
+
+#What is the biggest power, less than n?
+v = 1
+while True:
+   t=v*2
+   if t > n: 
+      break
+   v = t
+
+#Find the binary string
+s = ''
+while v > 0:
+   if n < v: 
+      s += '0'
+   else:
+      s += '1'
+      n -= v
+   v //=2  
+```
+
+**Step 4:** Try the code with a variety of numbers such as 26, 890, 0, and 14 and see if it works as you expect. 
