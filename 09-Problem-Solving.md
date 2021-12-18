@@ -1,10 +1,12 @@
-## What type of problems computers solve?
+## What type of problems do computers solve?
 
-Computers fundamentally solve problems that require [decision making](https://github.com/csdeptku/CS126-Python/wiki/06-Conditional-Statements) and [repetition](https://github.com/csdeptku/CS126-Python/wiki/06-Conditional-Statements). In many cases, computers are used to execute instructions that eventually find solutions to hard problems that require searching for a number. For example, one can use computers to find the result of dividing x by y or find the square root of a number x. These are among the many fundamentally numerical problems that computers are here to solve. However, that said, as we may already know, computers do not think. Computer scientists have developed language and computing tools for us to use to instruct a computer to find the solutions we would like to have. For this, we will need to understand and develop problem-solving abilities to become capable programmers. 
+Computers fundamentally solve problems that require [decision making](https://github.com/csdeptku/CS126-Python/wiki/06-Conditional-Statements) and [repetition](https://github.com/csdeptku/CS126-Python/wiki/06-Conditional-Statements). In many cases, computers are used to execute instructions that eventually find solutions to hard problems. For example, one can use computers to find the result of dividing x by y or find the square root of a number x. These are among the many fundamentally numerical problems that computers are here to solve. However, as we may already know, computers do not think and do not have intrinsic intelligence. We need to tell computers what to do and how to do it. Depending on the programming language used to program a computer, our own thinking and problem-solving skills differ. With Python, we need to write down a detailed sequence of instructions for the computer to follow to come up with the results we want. Thus, the kind of problem-solving skills that we need is not limited to solving a numerical problem by pencil and paper. We also need to figure out a method to _teach_ the computer to automatically produce the results as we would expect. 
+
 
 ## How should we think about numerical problems? 
+A good way to think about solving problems with computer programs is to go back in time. Imagine you live several hundred years ago with access only to a pen and a set of papers. How would you solve a numerical problem such as finding the root of a function? You need to come up with a _procedure_ or an _algorithm_ that you can use now and in the future to find the root of a particular function. You can write that algorithm on paper (in terms of steps required to produce the results) so that someone else who has the same goal but hasn't thought about a way to solve the problem can follow your steps and produce the results. This is the type of problem-solving skill that we would like to develop in this section. As we will see below, we can use a simple recipe for _designing_ solutions for computers to solve problems for us. 
 
-To think about numerical problems, we can use a simple recipe of four steps: 
+We will summarize the simple recipe for producing programs in four steps.  
 1. Understand the problem, the available input **X**, and the required output **Y**. 
 2. Design a solution involving the use of input/output, decision-making, and repetition. 
 3. Translate your solution in the programming language you want to use. 
@@ -177,3 +179,4 @@ while v > 0:
 ```
 
 **Step 4:** Try the code with a variety of numbers such as 26, 890, 0, and 14 and see if it works as you expect. 
+
